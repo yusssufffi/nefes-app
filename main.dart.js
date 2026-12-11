@@ -381,7 +381,7 @@ break
 default:s=null}s=A.W(s,t.N)
 return s},
 aUx(){var s=A.cX().b,r=s==null?null:s.canvasKitVariant
-s=A.aX_(A.aDD(B.MS,r==null?"auto":r))
+s=A.aX_(A.aDD(B.MU,r==null?"auto":r))
 return new A.aa(s,new A.awd(),A.a0(s).i("aa<1,y>"))},
 aWn(a,b){return b+a},
 a_v(){var s=0,r=A.N(t.m),q,p,o,n
@@ -443,7 +443,7 @@ case 1:return A.L(q,r)}})
 return A.M($async$awm,r)},
 aN3(a){switch(1){case 1:return $.bn.bR().ColorFilter.MakeMatrix(A.aN4(a.c))}},
 aN4(a){var s,r=new Float32Array(20)
-for(s=0;s<20;++s)if(B.c.m(B.LQ,s))r[s]=a[s]/255
+for(s=0;s<20;++s)if(B.c.m(B.LO,s))r[s]=a[s]/255
 else r[s]=a[s]
 return r},
 azB(a,b,c){var s=new v.G.window.flutterCanvasKit.Font(c),r=A.n_(A.b([0],t.t))
@@ -1549,11 +1549,11 @@ aAQ(a){var s=!1
 if($.aT().gcG()===B.aH||$.aT().gcG()===B.bY)if(a!=null)s=a===".SF Pro Text"||a===".SF Pro Display"||a===".SF UI Text"||a===".SF UI Display"
 return s},
 aHF(){if(A.aIU())return B.qA
-if($.aT().gcG()===B.aH||$.aT().gcG()===B.bY)return B.Mh
+if($.aT().gcG()===B.aH||$.aT().gcG()===B.bY)return B.Mg
 throw A.i(A.aU("Should only be called on Mac or iOS."))},
 aVL(){if(A.aIU())return B.qA
 if($.aT().gcG()===B.aH||$.aT().gcG()===B.bY)return A.aHF()
-return B.Me},
+return B.Md},
 aIt(a,b){var s,r,q,p,o=new A.cp("")
 A.aI9(a,o)
 if(!A.aAR(a)&&!A.aAQ(a)){s=b==null
@@ -14222,7 +14222,7 @@ r.toString
 A.eR(r)
 q=a.h(0,"swipeEdge")
 q.toString
-return new A.nc(s,r,B.MJ[A.dF(q)])},
+return new A.nc(s,r,B.ML[A.dF(q)])},
 CR:function CR(a,b){this.a=a
 this.b=b},
 nc:function nc(a,b,c){this.a=a
@@ -17546,7 +17546,7 @@ t.Dn.a(a)
 s=J.bB(a)
 r=s.h(a,0)
 r.toString
-switch(B.M_[A.dF(r)].a){case 0:s=s.hz(a,1)
+switch(B.LY[A.dF(r)].a){case 0:s=s.hz(a,1)
 r=s[0]
 r.toString
 A.dF(r)
@@ -22761,8 +22761,8 @@ break
 case 4:s=l.a
 s===$&&A.a()
 s=A.bv(s,200)
-r=A.bv(A.a3k(l,B.qD,B.Mj),24)
-q=A.bv(A.a3k(l,B.qD,B.N0),32)
+r=A.bv(A.a3k(l,B.qB,B.Mi),24)
+q=A.bv(A.a3k(l,B.qB,B.N0),32)
 p=A.bv(l.a,10)
 o=A.bv(l.a,12)
 l.d===$&&A.a()
@@ -22772,8 +22772,8 @@ break
 case 5:s=l.a
 s===$&&A.a()
 s=A.bv(A.An(s+240),40)
-r=A.bv(A.a3k(l,B.qF,B.ND),24)
-q=A.bv(A.a3k(l,B.qF,B.NE),32)
+r=A.bv(A.a3k(l,B.qD,B.ND),24)
+q=A.bv(A.a3k(l,B.qD,B.NE),32)
 p=A.bv(l.a+15,8)
 o=A.bv(l.a+15,12)
 l.d===$&&A.a()
@@ -23235,7 +23235,7 @@ aDv(a,b,c){if(b!=null&&!b.j(0,B.A))return A.Kp(b.bc(A.aOv(c)),a)
 return a},
 aOv(a){var s,r,q,p,o,n
 if(a<0)return 0
-for(s=0;r=B.qE[s],q=r.a,a>=q;){if(a===q||s+1===6)return r.b;++s}p=B.qE[s-1]
+for(s=0;r=B.qC[s],q=r.a,a>=q;){if(a===q||s+1===6)return r.b;++s}p=B.qC[s-1]
 o=p.a
 n=p.b
 return n+(a-o)/(q-o)*(r.b-n)},
@@ -27743,7 +27743,7 @@ this.c=this.a=null},
 apx:function apx(a){this.a=a},
 apw:function apw(a,b){this.a=a
 this.b=b},
-aXx(a){var s=t.zy,r=A.W(new A.aK(B.qC,new A.axE(),s),s.i("A.E"))
+aXx(a){var s=t.zy,r=A.W(new A.aK(B.qI,new A.axE(),s),s.i("A.E"))
 return r[B.h.aW(B.h.c3(A.aND(A.ct(a),A.di(a),A.dr(a),0,0,0,0,0).a,864e5),r.length)]},
 axE:function axE(){},
 mh:function mh(a,b,c,d,e){var _=this
@@ -28153,7 +28153,7 @@ NN:function NN(a,b,c){this.c=a
 this.d=b
 this.a=c},
 NV:function NV(a){this.a=a},
-aBn(a,b,c){return A.aBq(new A.axD(),"Vazge\xe7","Tamam",a,"Ge\xe7erli bir saat gir",c,"Saat",b,"Dakika")},
+aBn(a,b,c){return A.aBq(new A.axD(),"Vazge\xe7","Tamam",a,"Ge\xe7erli bir saat girebilir misin?",c,"Saat",b,"Dakika")},
 axD:function axD(){},
 Bl:function Bl(a,b,c){this.c=a
 this.d=b
@@ -28772,7 +28772,7 @@ j=23*(k+0.305)*l/(a1+11*l*a3+108*l*a2)
 i=j*a3
 h=j*a2
 g=460*k
-f=A.azf(A.b([A.az_((g+451*i+288*h)/1403),A.az_((g-891*i-261*h)/1403),A.az_((g-220*i-6300*h)/1403)],p),B.Lp)
+f=A.azf(A.b([A.az_((g+451*i+288*h)/1403),A.az_((g-891*i-261*h)/1403),A.az_((g-220*i-6300*h)/1403)],p),B.Lo)
 g=f[0]
 if(g<0||f[1]<0||f[2]<0)return 0
 e=f[1]
@@ -28790,7 +28790,7 @@ if(p!==0)return p
 return A.aD1(A.aP8(q,r))},
 aD2(a,b,c){return((a&255)<<16|(b&255)<<8|c&255|4278190080)>>>0},
 aD1(a){return A.aD2(A.a21(a[0]),A.a21(a[1]),A.a21(a[2]))},
-ye(a){return A.azf(A.b([A.yd(B.h.fo(a,16)&255),A.yd(B.h.fo(a,8)&255),A.yd(a&255)],t.n),B.M1)},
+ye(a){return A.azf(A.b([A.yd(B.h.fo(a,16)&255),A.yd(B.h.fo(a,8)&255),A.yd(a&255)],t.n),B.M_)},
 oU(a){return 100*A.aNk((a+16)/116)},
 aD3(a){return A.oT(a/100)*116-16},
 yd(a){var s=a/255
@@ -28899,7 +28899,7 @@ aIF(a,b){var s,r=A.cc(a.gfG(),a.gfz(),a.gfs(),0,0),q=A.cc(b.gfG(),b.gfz(),b.gfs(
 if(r.j(0,q))return"Bug\xfcn \xb7 "+A.ol(r)
 if(r.j(0,A.cc(A.ct(q),A.di(q),A.dr(q)+-1,0,0)))return"D\xfcn \xb7 "+A.ol(r)
 s=A.ct(r)===A.ct(q)?"":" "+A.ct(r)
-return A.ol(r)+s+" "+B.ML[A.aFh(r)-1]},
+return A.ol(r)+s+" "+B.MN[A.aFh(r)-1]},
 a_u(a,b){if(A.ct(a)!==A.ct(b))return A.ol(a)+" "+A.ct(a)+" \u2013 "+A.ol(b)+" "+A.ct(b)
 if(A.di(a)===A.di(b))return""+A.dr(a)+"\u2013"+A.ol(b)
 return A.ol(a)+" \u2013 "+A.ol(b)},
@@ -29787,7 +29787,7 @@ l.push(new A.ed(n[0],n[1],n[2],n[3],B.mr[m]))}return l},
 d9(a){var s,r,q=this.a
 q===$&&A.a()
 s=q.a.getGlyphPositionAtCoordinate(a.a,a.b)
-r=B.MN[J.aN(s.affinity.value)]
+r=B.MP[J.aN(s.affinity.value)]
 return new A.a6(J.aN(s.pos),r)},
 M0(a){var s=this.a
 s===$&&A.a()
@@ -30569,7 +30569,7 @@ akC(a,b,c){var s,r,q,p,o,n,m,l=this.abW(c.c)
 for(s=l.length,r=A.a0(a).i("aK<1>"),q=r.i("A.E"),p=0;p<s;++p){o=A.W(new A.aK(a,new A.a57(l[p],b),r),q)
 if(o.length!==0)return B.c.ga1(this.Qh(o,b))}n=this.Qh(a,b)
 if(n.length===1)return B.c.ga1(n)
-for(p=0;p<7;++p){m=A.aOL(n,new A.a58(B.Mp[p]))
+for(p=0;p<7;++p){m=A.aOL(n,new A.a58(B.Mq[p]))
 if(m!=null)return m}return B.c.ga1(n)},
 abW(a){var s,r,q
 if(B.j1.az(a)){s=B.j1.h(0,a)
@@ -31881,7 +31881,7 @@ if(c.b){q=t.f
 b=q.a(q.a(B.ch.fW(a4)).h(0,"data"))
 a=A.bO(b.h(0,"message"))
 if(a!=null&&a.length!==0){a0=A.az8(b,"assertiveness")
-c.a.Wk(a,B.Mf[a0==null?0:a0])}}a1.fd(a5,B.ch.c4(!0))
+c.a.Wk(a,B.Me[a0==null?0:a0])}}a1.fd(a5,B.ch.c4(!0))
 return
 case"flutter/navigation":q=a1.gd3().b
 p=t.e8
@@ -35196,7 +35196,7 @@ if(r.f!==B.qg){r.f=B.qg
 r.Sm()}}return r.d.a.a2h(a)},
 Sm(){var s,r
 for(s=this.w,r=0;r<s.length;++r)s[r].$1(this.f)},
-a2g(a){if(B.c.m(B.N4,a))return this.f===B.iI
+a2g(a){if(B.c.m(B.N3,a))return this.f===B.iI
 return!1}}
 A.a4V.prototype={
 $0(){return new A.bt(Date.now(),0,!1)},
@@ -36902,7 +36902,7 @@ o=A.dF(s.h(0,"textAlignIndex"))
 n=A.dF(s.h(0,"textDirectionIndex"))
 m=A.fK(s.h(0,"fontWeightIndex"))
 l=m!=null?A.aII(m):"normal"
-p=new A.aig(new A.a4b(A.a7u(s,"fontSize"),l,A.bO(s.h(0,"fontFamily")),B.Mb[o],B.mr[n],A.a7u(s,"letterSpacing"),A.a7u(s,"wordSpacing"),A.a7u(s,"lineHeight")))
+p=new A.aig(new A.a4b(A.a7u(s,"fontSize"),l,A.bO(s.h(0,"fontFamily")),B.M9[o],B.mr[n],A.a7u(s,"letterSpacing"),A.a7u(s,"wordSpacing"),A.a7u(s,"lineHeight")))
 break
 case"TextInput.clearClient":p=B.ER
 break
@@ -45456,7 +45456,7 @@ q=A.n0(B.Qo,B.i,q==null?1:q)
 q.toString
 p=o.a5(p.gp())
 if(p==null)p=1
-return A.aGl(A.aFo(null,B.C,new A.u3(p,B.MG,new A.ci(B.Dz,this.e)),r,1,B.VB),q)}}
+return A.aGl(A.aFo(null,B.C,new A.u3(p,B.MI,new A.ci(B.Dz,this.e)),r,1,B.VB),q)}}
 A.Ia.prototype={
 l(){var s=this,r=s.bv$
 if(r!=null)r.J(s.gfP())
@@ -62018,7 +62018,7 @@ A.ln.prototype={}
 A.NT.prototype={
 lU(a,b){var s,r,q,p,o,n=$.Z.ad$.d.c
 if(n==null||n.e==null)return!1
-for(s=t.J,r=0;r<2;++r){q=B.N5[r]
+for(s=t.J,r=0;r<2;++r){q=B.N4[r]
 p=n.e
 p.toString
 o=A.aya(p,q,s)
@@ -64031,7 +64031,7 @@ q.bn()
 q.cE$.D(0,s.gahr())
 s.e=q}return q},
 gS_(){var s=this.f
-return s===$?this.f=new A.ana(1,B.Ma,B.c_):s},
+return s===$?this.f=new A.ana(1,B.M8,B.c_):s},
 gfL(){var s=this.z
 s=s==null?null:$.c0().d===s
 return s===!0},
@@ -82070,7 +82070,7 @@ A.arQ.prototype={
 $2(a,b){return this.a.A$.bV(a,this.b)},
 $S:13}
 A.RG.prototype={
-gMY(){return B.Mo},
+gMY(){return B.Mp},
 WS(a){var s
 switch(a.a){case 0:s=this.d.b
 break
@@ -87293,7 +87293,7 @@ r.f=s.d},
 $S:0}
 A.MS.prototype={
 F(a){var s=this.c.N(0,new A.h(0,40.95))
-return A.aFo(A.Kr(null,B.Gs,!0),B.T,new A.u3(1,B.Ns,new A.ci(B.Dx,B.B)),s,1.25,B.VD)}}
+return A.aFo(A.Kr(null,B.Gs,!0),B.T,new A.u3(1,B.Nt,new A.ci(B.Dx,B.B)),s,1.25,B.VD)}}
 A.pL.prototype={
 H(){return"MaterialType."+this.b}}
 A.u4.prototype={
@@ -88026,7 +88026,7 @@ $3(a,b,c){return new A.od(b,this.a,!1,c,null)},
 $S:212}
 A.Nx.prototype={
 a7S(a){var s=t.Tr
-s=A.W(new A.aa(B.MX,new A.abZ(a),s),s.i("av.E"))
+s=A.W(new A.aa(B.MY,new A.abZ(a),s),s.i("av.E"))
 return s},
 j(a,b){if(b==null)return!1
 if(this===b)return!0
@@ -92401,7 +92401,7 @@ n=new A.nz(new A.dW(o,m,m,B.an,m,m,m,m,m,m,b),B.as,B.V,n,m,m,m,m,B.aR,m,B.bH)
 n.pj()
 l.push(new A.iw(p>=12,n))}return l},
 Ow(a,b){var s,r,q,p,o,n=null,m=A.b([],t.sK)
-for(s=t.w,r=0;r<12;++r){q=B.Nt[r]
+for(s=t.w,r=0;r<12;++r){q=B.Nu[r]
 p=this.e
 p===$&&A.a()
 o=this.c
@@ -92418,7 +92418,7 @@ p=new A.nz(new A.dW(o,n,n,B.an,n,n,n,n,n,n,b),B.as,B.V,p,n,n,n,n,B.aR,n,B.bH)
 p.pj()
 m.push(new A.iw(!1,p))}return m},
 OB(a,b){var s,r,q,p,o,n,m=null,l=A.b([],t.sK)
-for(s=t.w,r=0;r<12;++r){q=B.MI[r]
+for(s=t.w,r=0;r<12;++r){q=B.MK[r]
 this.e===$&&A.a()
 p=q.b
 o=p<10?"0"+p:B.h.k(p)
@@ -92812,7 +92812,7 @@ return new A.Ht(new A.be(s,t.am),new A.lu(B.eb,A.hx(B.Nz,t.iF),$.a9(),t.dX),s,A.
 A.Ht.prototype={
 gko(){var s,r,q,p=this,o=p.d
 if(o===$){s=p.a.z
-r=A.hx(B.Mc,t.LC)
+r=A.hx(B.Ma,t.LC)
 q=$.a9()
 p.d!==$&&A.ac()
 o=p.d=new A.lu(s,r,q,t.rP)}return o},
@@ -92820,7 +92820,7 @@ geu(){var s=this.e
 return s===$?this.e=new A.uH(this.a.c,$.a9()):s},
 gmI(){var s,r,q,p=this,o=p.w
 if(o===$){s=p.a.Q
-r=A.hx(B.qG,t.Md)
+r=A.hx(B.qE,t.Md)
 q=$.a9()
 p.w!==$&&A.ac()
 o=p.w=new A.nj(s,r,q,t.iw)}return o},
@@ -93002,12 +93002,12 @@ if(i)return new A.tJ(1,B.qa,j,null)
 return j},
 $S:16}
 A.Hs.prototype={
-aa(){var s=null,r=t._d,q=A.hx(B.qI,r),p=$.a9()
-return new A.Hx(new A.lu(B.fb,q,p,t.qD),new A.nj(s,A.hx(B.qI,r),p,t.Bv),new A.BM(s,p),new A.BM(s,p),s,A.p(t.yb,t.M),s,!0,s)}}
+aa(){var s=null,r=t._d,q=A.hx(B.qH,r),p=$.a9()
+return new A.Hx(new A.lu(B.fb,q,p,t.qD),new A.nj(s,A.hx(B.qH,r),p,t.Bv),new A.BM(s,p),new A.BM(s,p),s,A.p(t.yb,t.M),s,!0,s)}}
 A.Hx.prototype={
 gmI(){var s,r,q,p=this,o=p.y
 if(o===$){s=p.a.as
-r=A.hx(B.qG,t.Md)
+r=A.hx(B.qE,t.Md)
 q=$.a9()
 p.y!==$&&A.ac()
 o=p.y=new A.nj(s,r,q,t.iw)}return o},
@@ -93475,7 +93475,7 @@ A.Ai.prototype={
 aa(){return new A.Uo()}}
 A.Uo.prototype={
 F(a){var s=null,r=this.d
-return A.k0(s,new A.Mn(r,B.LP,s),new A.Na(r,B.ME,new A.apx(this),s),s)}}
+return A.k0(s,new A.Mn(r,B.LN,s),new A.Na(r,B.MG,new A.apx(this),s),s)}}
 A.apx.prototype={
 $1(a){var s=this.a
 return s.a2(new A.apw(s,a))},
@@ -93523,7 +93523,7 @@ l(){var s=this.e
 s===$&&A.a()
 s.aT()
 this.aw()},
-F(a){var s,r,q,p=this,o=null,n=a.a8(t.c).f,m=A.D(a).ok,l=n.gWi(),k=B.h.c3(45e6-p.gmu().a,1000),j=A.oy(A.iU(o,o,B.iM,o,o,new A.ak3(a),o,o,"Kapat"),B.a_V,0),i=A.ak(l.c,o,o,o,o,m.r,o,o,o),h=A.ak("45 saniyelik k\u0131sa bir mola",o,o,o,o,m.z,o,o,o),g=p.gmu(),f=p.gmu().a>=45e6?B.GT:new A.QQ(l,n.gWh(),p.gmu(),o)
+F(a){var s,r,q,p=this,o=null,n=a.a8(t.c).f,m=A.D(a).ok,l=n.gWi(),k=B.h.c3(45e6-p.gmu().a,1000),j=A.oy(A.iU(o,o,B.iM,o,o,new A.ak3(a),o,o,"Kapat"),B.a_T,0),i=A.ak(l.c,o,o,o,o,m.r,o,o,o),h=A.ak("45 saniyelik k\u0131sa bir mola",o,o,o,o,m.z,o,o,o),g=p.gmu(),f=p.gmu().a>=45e6?B.GT:new A.QQ(l,n.gWh(),p.gmu(),o)
 k=A.ak(A.aBl(k/1000),o,o,o,o,m.c,B.b7,o,o)
 s=A.ak("kalan s\xfcre",o,o,o,o,m.Q,B.b7,o,o)
 r=p.gmu().a>=45e6?"Tamam":"Bitir"
@@ -93546,13 +93546,13 @@ $0(){return A.cn(this.a,!1).cH()},
 $S:0}
 A.QQ.prototype={
 F(a){var s,r=this,q=new A.ak1(r,A.D(a).ok),p=new A.ak2(q)
-switch(r.c.a){case 0:s=A.c1(A.b([A.aCN(B.h.c3(r.e.a,1000)/1000),B.ao,q.$1(B.Ny)],t.p),B.U,B.w,B.bI,0,B.O)
+switch(r.c.a){case 0:s=A.c1(A.b([A.aCN(B.h.c3(r.e.a,1000)/1000),B.ao,q.$1(B.Mc)],t.p),B.U,B.w,B.bI,0,B.O)
 break
-case 1:s=new A.oY(A.ax6(B.MU,r.e).b,220,null)
+case 1:s=new A.oY(A.ax6(B.MF,r.e).b,220,null)
 break
-case 2:s=p.$3(r.d,"Sakin bir deniz. K\u0131y\u0131ya vuran yumu\u015fak dalgalar.",B.Lq)
+case 2:s=p.$3(r.d,"Sakin bir deniz. K\u0131y\u0131ya vuran yumu\u015fak dalgalar.",B.Nr)
 break
-case 3:s=p.$3(r.d,"\u015eu an buraday\u0131m.",B.Ln)
+case 3:s=p.$3(r.d,"\u015eu an buraday\u0131m.",B.Mm)
 break
 default:s=null}return s}}
 A.ak1.prototype={
@@ -93601,9 +93601,9 @@ s===$&&A.a()
 q.T0(A.c8(0,B.e.aQ(s*q.gqA()*1000),0,0))}s=q.c
 s.toString
 A.a_z(A.cn(s,!1),q.f)},
-F(a){var s=this,r=null,q=A.D(a).ok,p=A.oy(A.iU(r,r,B.iL,r,r,new A.al2(a),r,r,"Geri"),A.ak(s.a.c.b,r,r,r,r,r,r,r,r),0),o=A.ak("Yava\u015fla. Sadece burada ol.",r,r,r,r,q.r,r,r,r),n=A.ak("4 sn al \xb7 4 sn tut \xb7 6 sn ver",r,r,r,r,q.z,r,r,r),m=s.gq5(),l=A.hj(m,new A.al3(s),r),k=A.hj(m,new A.al4(s,q),r),j=q.Q,i=A.ak("kalan s\xfcre",r,r,r,r,j,B.b7,r,r),h=m.r
+F(a){var s=this,r=null,q=A.D(a).ok,p=A.oy(A.iU(r,r,B.iL,r,r,new A.al2(a),r,r,"Geri"),A.ak(s.a.c.b,r,r,r,r,r,r,r,r),0),o=A.ak("Nefesinin ak\u0131\u015f\u0131n\u0131 fark etmeye ne dersin?",r,r,r,r,q.r,r,r,r),n=A.ak("4 sn al \xb7 4 sn tut \xb7 6 sn ver",r,r,r,r,q.z,r,r,r),m=s.gq5(),l=A.hj(m,new A.al3(s),r),k=A.hj(m,new A.al4(s,q),r),j=q.Q,i=A.ak("kalan s\xfcre",r,r,r,r,j,B.b7,r,r),h=m.r
 h=!(h!=null&&h.a!=null)&&m.gap()!==B.X
-return A.k0(p,A.h2(!0,new A.bf(B.bU,A.c1(A.b([o,B.ca,n,B.cq,l,B.cq,k,B.bZ,i,B.ao,new A.Cq(h,m.gap()===B.X,s.gam4(),s.gab6(),r),B.ao,A.ak("Dikkatin da\u011f\u0131l\u0131rsa nazik\xe7e nefesine d\xf6n.",r,r,r,r,j,B.b7,r,r)],t.p),B.bp,B.w,B.D,0,B.O),r),!1,!0),r,r)}}
+return A.k0(p,A.h2(!0,new A.bf(B.bU,A.c1(A.b([o,B.ca,n,B.cq,l,B.cq,k,B.bZ,i,B.ao,new A.Cq(h,m.gap()===B.X,s.gam4(),s.gab6(),r),B.ao,A.ak("Dikkatin da\u011f\u0131l\u0131rsa nazik\xe7e nefesine d\xf6nebilirsin.",r,r,r,r,j,B.b7,r,r)],t.p),B.bp,B.w,B.D,0,B.O),r),!1,!0),r,r)}}
 A.al0.prototype={
 $0(){},
 $S:0}
@@ -93648,7 +93648,7 @@ s.toString
 A.cn(s,!1).a_O(A.pJ(new A.alH(),null,t.z))},
 F(a){var s,r=this,q=null,p=A.D(a).ok,o=A.oy(A.iU(q,q,B.iM,q,q,new A.alJ(a),q,q,"Kapat"),q,q),n=r.d,m=n?B.DY:B.DZ,l=n?"Bu an\u0131 fark ettin.":"Anda m\u0131s\u0131n?"
 l=A.ba(q,q,A.ak(l,q,q,q,q,p.e,B.b7,q,q),!1,q,q,q,!1,q,!1,q,q,!0,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,B.x,q)
-n=n?"G\xfcn\xfcne bu fark\u0131ndal\u0131kla devam et.":"\u015eu an ne yap\u0131yorsun, neredesin, nas\u0131ls\u0131n?"
+n=n?"Bu fark\u0131ndal\u0131\u011f\u0131 g\xfcn\xfcne ta\u015f\u0131yabilirsin.":"\u015eu an ne yap\u0131yorsun, neredesin, nas\u0131ls\u0131n?"
 s=t.p
 n=A.b([B.cq,m,B.bC,l,B.ca,A.ak(n,q,q,q,q,p.y,B.b7,q,q),B.cq],s)
 if(r.d)n.push(new A.eF("Kapat",q,new A.alK(a),!1,!0,q))
@@ -93708,7 +93708,7 @@ A.a_z(A.cn(s,!1),r.r)},
 F(a){var s,r,q,p,o,n,m,l=this,k=null,j=A.D(a).ok,i=B.h.c3(A.c8(0,0,l.a.c.c,0).a-l.gFf().a,1000),h=A.iU(k,k,B.iL,k,k,new A.aol(a),k,k,"Geri"),g=l.a.c
 h=A.oy(h,A.ak(g.b,k,k,k,k,k,k,k,k),0)
 s=A.ak(g.d,k,k,k,k,j.r,k,k,k)
-g=A.ak(""+g.c+" dk \xb7 Kendi h\u0131z\u0131nda takip et",k,k,k,k,j.z,k,k,k)
+g=A.ak(""+g.c+" dk \xb7 Kendi h\u0131z\u0131nda takip edebilirsin",k,k,k,k,j.z,k,k,k)
 r=l.gFf()
 q=l.a.c
 p=A.c8(0,0,q.c,0)
@@ -93717,7 +93717,7 @@ i=A.ak(A.aBl(i/1000),k,k,k,k,j.c,B.b7,k,k)
 o=j.Q
 n=A.ak("kalan s\xfcre",k,k,k,k,o,B.b7,k,k)
 m=l.d.b!=null&&!l.f
-return A.k0(h,A.h2(!0,new A.bf(B.bU,A.c1(A.b([s,B.ca,g,B.ao,new A.Cr(r,p,k),B.cq,new A.oY(q,220,k),B.cq,i,B.bZ,n,B.ao,new A.Cq(m,l.f,l.gacc(),l.gac9(),k),B.ao,A.ak("Dikkatin da\u011f\u0131l\u0131rsa nazik\xe7e geri d\xf6n.",k,k,k,k,o,B.b7,k,k)],t.p),B.bp,B.w,B.D,0,B.O),k),!1,!0),k,k)}}
+return A.k0(h,A.h2(!0,new A.bf(B.bU,A.c1(A.b([s,B.ca,g,B.ao,new A.Cr(r,p,k),B.cq,new A.oY(q,220,k),B.cq,i,B.bZ,n,B.ao,new A.Cq(m,l.f,l.gacc(),l.gac9(),k),B.ao,A.ak("Dikkatin da\u011f\u0131l\u0131rsa nazik\xe7e geri d\xf6nebilirsin.",k,k,k,k,o,B.b7,k,k)],t.p),B.bp,B.w,B.D,0,B.O),k),!1,!0),k,k)}}
 A.aom.prototype={
 $1(a){return this.a.acb()},
 $S:72}
@@ -93750,7 +93750,7 @@ case 2:o.Bp()
 o.DC(A.aFT(null,null,null,null,null,B.T,null,A.ak("G\xfcnl\xfc\u011f\xfcne eklendi: "+b.c,null,null,null,null,null,null,null,null),null,B.lE,null,null,null,null,null,null,null,null,null,null))
 return A.L(null,r)}})
 return A.M($async$yZ,r)},
-F(a){var s,r,q,p=null,o=a.a8(t.c).f,n=new A.bt(Date.now(),0,!1),m=t.p,l=A.b([A.cv(A.b([A.cM(new A.nm("Merhaba "+o.ga_i(),"Bug\xfcn, oldu\u011fun yerden ba\u015fla.",p),1),A.iU(p,p,B.KL,p,p,new A.a6M(a),p,p,"Ayarlar")],m),B.a7,B.w,B.D,0,p),B.bC,new A.XB(o.ga2G(),p),B.ao],m),k=A.aR3(o,new A.bt(Date.now(),0,!1))
+F(a){var s,r,q,p=null,o=a.a8(t.c).f,n=new A.bt(Date.now(),0,!1),m=t.p,l=A.b([A.cv(A.b([A.cM(new A.nm("Merhaba "+o.ga_i(),"Bug\xfcn, oldu\u011fun yerden ba\u015flayabilirsin.",p),1),A.iU(p,p,B.KL,p,p,new A.a6M(a),p,p,"Ayarlar")],m),B.a7,B.w,B.D,0,p),B.bC,new A.XB(o.ga2G(),p),B.ao],m),k=A.aR3(o,new A.bt(Date.now(),0,!1))
 if(k!=null)B.c.M(l,A.b([A.aEU("\u015eimdi bak","Saat "+A.a_y(k.a,k.b)+" hat\u0131rlatmas\u0131ndan bu yana bir an durmad\u0131n. Kendine k\u0131sa bir ara vermek ister misin?","\u015eimdi de\u011fil",B.qm,new A.a6N(a),o.gaux(),"Anda m\u0131s\u0131n?"),B.ao],m))
 s=A.aS1(o,new A.bt(Date.now(),0,!1))
 r={}
@@ -93787,7 +93787,7 @@ $S:117}
 A.XB.prototype={
 F(a){var s=null,r=A.D(a),q=this.c,p=q>0,o=p?B.K9:B.Kn
 o=A.fW(o,r.ax.k3,s,20)
-q=p?""+q+" g\xfcn \xfcst \xfcste":"Bug\xfcn ilk ad\u0131m\u0131n\u0131 at"
+q=p?""+q+" g\xfcn \xfcst \xfcste":"\u0130lk ad\u0131m\u0131 bug\xfcn atmaya ne dersin?"
 return A.cv(A.b([o,B.c8,A.ak(q,s,s,s,s,r.ok.as,s,s,s)],t.p),B.U,B.w,B.D,0,s)}}
 A.Sh.prototype={
 F(a){var s,r,q=null,p=A.D(a),o=p.ok,n=p.ax,m=n.d
@@ -93807,7 +93807,7 @@ k.push(new A.a3(A.cc(A.ct(o),A.di(o),A.dr(o)+1,0,0),new A.T2(p,l,n)))}for(s=B.c.
 k.push(new A.a3(o.a,new A.Xg(o,l,n)))}B.c.eE(k,new A.a7l())
 s=B.bU.v5(96)
 r=A.cc(l.gfG(),l.gfz(),l.gfs(),0,0)
-r=A.b([B.SZ,B.ao,new A.Qw(A.cc(A.ct(r),A.di(r),A.dr(r)+(1-A.aFh(l)),0,0),l,new A.a7m(m),n),B.aP,new A.pC(B.iK,"\u0130ki haftal\u0131k \xf6zetlerin","Pratiklerine, duygular\u0131na ve notlar\u0131na geri d\xf6n.",new A.a7n(a),n),B.bC,B.T9,B.c9],t.p)
+r=A.b([B.SZ,B.ao,new A.Qw(A.cc(A.ct(r),A.di(r),A.dr(r)+(1-A.aFh(l)),0,0),l,new A.a7m(m),n),B.aP,new A.pC(B.iK,"\u0130ki haftal\u0131k \xf6zetlerin","Pratiklerine, duygular\u0131na ve notlar\u0131na yeniden bakabilirsin.",new A.a7n(a),n),B.bC,B.T9,B.c9],t.p)
 if(k.length===0)r.push(A.ak("Hen\xfcz kay\u0131t yok. Ana sayfadan nas\u0131l hissetti\u011fini se\xe7ebilir ya da bug\xfcn\xfc yazabilirsin.",n,n,n,n,A.D(a).ok.z,n,n,n))
 for(o=k.length,q=0;q<k.length;k.length===o||(0,A.x)(k),++q)r.push(new A.bf(B.J0,k[q].b,n))
 return A.k0(n,A.h2(!0,A.Ac(r,s),!1,!0),n,new A.tK(B.KN,new A.a7o(a),B.a_Z,n))}}
@@ -93871,7 +93871,7 @@ d=A.ez(h,A.fW(B.Ks,s,h,h),B.C,h,h,new A.d4(d,h,h,h,h,h,B.ee),h,48,h,h,h,h,48)
 r=f.e
 q=r==null
 p=A.ak("nefes",h,h,h,h,q?h:r.Xb(B.bf),h,h,h)
-r=A.ba(h,h,A.ak("Kendine k\xfc\xe7\xfck\nbir alan a\xe7.",h,h,h,h,q?h:r.Xc(1.45),h,h,h),!1,h,h,h,!1,h,!1,h,h,!0,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,B.x,h)
+r=A.ba(h,h,A.ak("Kendine k\xfc\xe7\xfck\nbir alan a\xe7abilirsin.",h,h,h,h,q?h:r.Xc(1.45),h,h,h),!1,h,h,h,!1,h,!1,h,h,!0,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,B.x,h)
 o=f.y
 n=A.ak("Workshop'ta ba\u015flad\u0131\u011f\u0131n yolculu\u011fa her g\xfcn birka\xe7 dakikayla devam et",h,h,h,h,o,h,h,h)
 m=f.as
@@ -93914,7 +93914,7 @@ q=A.ak(r.c,m,m,m,m,m,m,m,m)
 p=r===n.d
 o=p?B.B:m
 k.push(new A.K3(q,new A.arg(n,r),p,o,m))}l=A.b([B.SX,B.ao,A.aAc(k,8,8),B.ao,A.ba(m,m,A.ak(n.d.d,m,m,m,m,A.D(a).ok.r,m,m,m),!1,m,m,m,!1,m,!1,m,m,!0,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,B.x,m),B.c9],l)
-for(k=B.c.ga4(B.qC),q=new A.ji(k,new A.arh(n));q.v();){p=k.gK()
+for(k=B.c.ga4(B.qI),q=new A.ji(k,new A.arh(n));q.v();){p=k.gK()
 l.push(new A.bf(B.J_,new A.NN(p,new A.ari(a,p),m),m))}return A.h2(!0,A.Ac(l,B.bU),!1,!0)}}
 A.arh.prototype={
 $1(a){return a.e===this.a.d},
@@ -93954,7 +93954,7 @@ i=h==null?i.b:h
 h=A.cE(16)
 s=t.p
 h=A.ez(n,A.cv(A.b([B.KC,B.jT,A.cM(A.ak(l.c+" \xb7 "+A.aIE(l.d),n,n,n,n,m.as,n,n,n),1)],s),B.U,B.w,B.D,0,n),B.C,n,n,new A.d4(i,n,n,h,n,n,B.b2),n,n,n,B.J9,n,n,n)
-i=A.ak("\u0130stersen bir duygu se\xe7.",n,n,n,n,m.Q,n,n,n)
+i=A.ak("\u0130stersen bir duygu se\xe7ebilirsin.",n,n,n,n,m.Q,n,n,n)
 r=o.e
 q=o.d
 p=A.vg(n,B.c4,!1,n,!0,B.T,n,A.IZ(),q,n,n,n,n,n,2,B.KS,B.ai,!0,n,n,!0,n,!1,n,B.cc,n,n,n,n,n,n,n,n,6,3,n,!1,"\u2022",n,new A.arN(o),n,n,n,!1,n,n,!1,n,!0,n,B.dG,n,n,n,n,n,n,n,n,n,n,n,n,!0,B.as,n,B.jX,n,n,n,n)
@@ -94042,7 +94042,7 @@ break}s=4
 return A.J(p.jF(new A.atq(a,o)),$async$tw)
 case 4:case 1:return A.L(q,r)}})
 return A.M($async$tw,r)},
-F(a){var s,r,q,p,o,n,m,l,k,j=this,i=null,h=a.a8(t.c).f,g=A.D(a).ok,f=h.gWi(),e=h.gA5(),d=A.oy(A.iU(i,i,B.iL,i,i,new A.atw(a),i,i,"Geri"),B.a_T,0),c=g.y
+F(a){var s,r,q,p,o,n,m,l,k,j=this,i=null,h=a.a8(t.c).f,g=A.D(a).ok,f=h.gWi(),e=h.gA5(),d=A.oy(A.iU(i,i,B.iL,i,i,new A.atw(a),i,i,"Geri"),B.a_U,0),c=g.y
 c=c==null?i:c.bm(A.D(a).ax.k3)
 s=t.p
 c=A.b([B.Te,B.aP,A.vg(i,B.c4,!1,i,!0,B.T,i,A.IZ(),j.d,i,i,i,i,i,2,B.KU,B.ai,!0,i,i,!0,i,!1,i,B.cc,i,i,i,i,i,i,i,i,1,i,i,!1,"\u2022",i,new A.atx(h),i,i,i,!1,i,i,!1,i,!0,i,B.dG,i,i,i,i,i,i,i,i,i,i,i,c,!0,B.as,i,B.C2,i,i,i,i),B.bC,B.Tk,B.aP,new A.Cs("G\xfcnl\xfck pratik hat\u0131rlatmas\u0131","Se\xe7ti\u011fin saatte prati\u011fini hat\u0131rlat\u0131r.",h.gIW(),new A.aty(j,h),i)],s)
@@ -94054,9 +94054,9 @@ c.push(B.bZ)
 q=g.z
 c.push(A.ak('Dikkatin da\u011f\u0131ld\u0131\u011f\u0131nda seni ana geri getiren \u015fey. "Anda m\u0131s\u0131n?" sorusuna "De\u011filim" dedi\u011finde bununla k\u0131sa bir mola verirsin.',i,i,i,i,q,i,i,i))
 c.push(B.aP)
-for(p=0;p<4;++p){o=B.qB[p]
-B.c.M(c,A.b([new A.K2(o.e,o.c,o.d,o===f,new A.atA(h,o),i),B.ca],s))}n=f===B.oi
-if(n||f===B.oj){n=n?"G\xf6r\xfcnt\xfcn\xfc tarif et":"C\xfcmlen"
+for(p=0;p<4;++p){o=B.qG[p]
+B.c.M(c,A.b([new A.K2(o.e,o.c,o.d,o===f,new A.atA(h,o),i),B.ca],s))}n=f===B.oj
+if(n||f===B.oi){n=n?"G\xf6r\xfcnt\xfcn\xfc nas\u0131l tarif edersin?":"C\xfcmlen"
 B.c.M(c,A.b([B.bZ,A.ak(n,i,i,i,i,g.as,i,i,i),B.ca,A.vg(i,B.c4,!1,i,!0,B.T,i,A.IZ(),j.e,i,i,i,i,i,2,A.az4(i,i,i,i,i,i,i,i,!0,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,f.gaxn(),i,i,i,i,i,i,i,i,i,i,!0,!0,!1,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i),B.ai,!0,i,i,!0,i,!1,i,B.cc,i,i,i,i,i,i,i,i,4,2,i,!1,"\u2022",i,new A.atB(h,f),i,i,i,!1,i,i,!1,i,!0,i,B.dG,i,i,i,i,i,i,i,i,i,i,i,i,!0,B.as,i,B.jX,i,i,i,i)],s))}c.push(B.bC)
 c.push(B.Tb)
 c.push(B.aP)
@@ -94133,7 +94133,7 @@ $S:0}
 A.v9.prototype={
 F(a){var s=null,r=a.a8(t.c).f,q=new A.bt(Date.now(),0,!1),p=A.b([A.azX(r,q)],t.AI)
 B.c.M(p,A.azW(r,q))
-return A.k0(A.oy(A.iU(s,s,B.iL,s,s,new A.aht(a),s,s,"Geri"),B.a_U,0),A.aPF(new A.ahu(p,r),p.length,B.bU,new A.ahv()),s,s)}}
+return A.k0(A.oy(A.iU(s,s,B.iL,s,s,new A.aht(a),s,s,"Geri"),B.a_V,0),A.aPF(new A.ahu(p,r),p.length,B.bU,new A.ahv()),s,s)}}
 A.ahw.prototype={
 $1(a){return B.W3},
 $S:581}
@@ -94342,7 +94342,7 @@ return A.J(q.a.fn("String","two_week_summaries",B.bG.AO(p,null)),$async$uH)
 case 2:q.a3()
 return A.L(null,r)}})
 return A.M($async$uH,r)},
-gWi(){var s=A.aDC(B.qB,t.MW).h(0,A.bO(this.a.a.h(0,"anchor_type")))
+gWi(){var s=A.aDC(B.qG,t.MW).h(0,A.bO(this.a.a.h(0,"anchor_type")))
 return s==null?B.oh:s},
 gWh(){var s=A.bO(this.a.a.h(0,"anchor_text"))
 return s==null?"":s},
@@ -94745,7 +94745,7 @@ s=this.c
 r=t.p
 q=A.cv(A.b([A.ak("Bu hafta",h,h,h,h,f.at,h,h,h),B.cq,A.ak(A.a_u(s,A.cc(A.ct(s),A.di(s),A.dr(s)+6,0,0)),h,h,h,h,f.Q,h,h,h)],r),B.U,B.w,B.D,0,h)
 p=A.b([],r)
-for(o=this.e,n=this.d,m=0;m<7;++m){l=B.Mm[m]
+for(o=this.e,n=this.d,m=0;m<7;++m){l=B.Ml[m]
 k=o.$1(A.cc(A.ct(s),A.di(s),A.dr(s)+m,0,0))
 j=A.cc(A.ct(s),A.di(s),A.dr(s)+m,0,0)
 i=A.cc(n.gfG(),n.gfz(),n.gfs(),0,0)
@@ -98025,11 +98025,11 @@ B.ea=new A.e2(-1,-1)
 B.og=new A.Js(null)
 B.Dj=new A.ow(null)
 B.K6=new A.bN(57444,"MaterialIcons",!1)
-B.oh=new A.mh("Nefes","Nefesinin ak\u0131\u015f\u0131n\u0131 izle",B.K6,0,"breath")
-B.Kr=new A.bN(61774,"MaterialIcons",!1)
-B.oi=new A.mh("Hayali bir g\xf6r\xfcnt\xfc","Seni sakinle\u015ftiren bir yeri canland\u0131r",B.Kr,2,"image")
+B.oh=new A.mh("Nefes","Nefesinin ak\u0131\u015f\u0131n\u0131 izlemek",B.K6,0,"breath")
 B.Ko=new A.bN(61609,"MaterialIcons",!1)
-B.oj=new A.mh("Kendi c\xfcmlem","Sana iyi gelen bir c\xfcmleyi tekrarla",B.Ko,3,"phrase")
+B.oi=new A.mh("Kendi c\xfcmlem","Sana iyi gelen bir c\xfcmleyi tekrarlamak",B.Ko,3,"phrase")
+B.Kr=new A.bN(61774,"MaterialIcons",!1)
+B.oj=new A.mh("Hayali bir g\xf6r\xfcnt\xfc","Seni sakinle\u015ftiren bir yeri canland\u0131rmak",B.Kr,2,"image")
 B.Dl=new A.Jv(0,"normal")
 B.Dm=new A.Jv(1,"preserve")
 B.I=new A.hV(0,"dismissed")
@@ -98137,7 +98137,7 @@ B.d1=new A.JU(0,"tight")
 B.DW=new A.JU(1,"max")
 B.DX=new A.iJ(1,"Tamamland\u0131","Kendine iyi bak",null)
 B.DY=new A.iJ(1,"G\xfczel","Buradas\u0131n",null)
-B.DZ=new A.iJ(1,"Bir an","dur ve fark et",null)
+B.DZ=new A.iJ(1,"Bir an","durup fark etmek i\xe7in",null)
 B.am=new A.JV(0,"dark")
 B.ah=new A.JV(1,"light")
 B.d2=new A.xQ(0,"blink")
@@ -98579,7 +98579,7 @@ B.GS=new A.cY(0.075,0.82,0.165,1)
 B.dE=new A.cY(0,0,0.58,1)
 B.pu=new A.cY(0.67,0.03,0.65,0.09)
 B.pv=new A.cY(0.31,0,0.56,1)
-B.GT=new A.oY("\u015eimdi buradas\u0131n. G\xfcn\xfcne nazik\xe7e d\xf6n.",220,null)
+B.GT=new A.oY("\u015eimdi buradas\u0131n. Haz\u0131r oldu\u011funda g\xfcn\xfcne nazik\xe7e d\xf6nebilirsin.",220,null)
 B.a3B=new A.a28(2,"large")
 B.fo=new A.t(0.34901960784313724,0,0,0,B.f)
 B.hP=new A.t(0.5019607843137255,1,1,1,B.f)
@@ -99071,31 +99071,23 @@ B.a1N=new A.nH(0,"auto")
 B.a1O=new A.nH(1,"contain")
 B.CJ=new A.nH(2,"cover")
 B.Lm=s([B.a1N,B.a1O,B.CJ],A.ap("B<nH>"))
-B.GW=new A.aF("00:00","Bu c\xfcmleyi i\xe7inden yava\u015f\xe7a s\xf6yle.")
-B.GV=new A.aF("00:15","Her nefes veri\u015finde bir kez daha tekrarla.")
-B.Hf=new A.aF("00:30","C\xfcmlenin sende b\u0131rakt\u0131\u011f\u0131 hissi fark et.")
-B.Ln=s([B.GW,B.GV,B.Hf],t.eW)
 B.N_=s([1373.2198709594231,-1100.4251190754821,-7.278681089101213],t.n)
-B.MF=s([-271.815969077903,559.6580465940733,-32.46047482791194],t.n)
+B.MH=s([-271.815969077903,559.6580465940733,-32.46047482791194],t.n)
 B.NP=s([1.9622899599665666,-57.173814538844006,308.7233197812385],t.n)
-B.Lp=s([B.N_,B.MF,B.NP],t.zg)
-B.Hv=new A.aF("00:00","G\xf6zlerini kapatabilir ve bu g\xf6r\xfcnt\xfcy\xfc zihninde canland\u0131rabilirsin.")
-B.H9=new A.aF("00:15","Renklerini, \u0131\u015f\u0131\u011f\u0131n\u0131 ve seslerini fark et.")
-B.Hm=new A.aF("00:30","Bu yerin sakinli\u011fini bedeninde hisset.")
-B.Lq=s([B.Hv,B.H9,B.Hm],t.eW)
+B.Lo=s([B.N_,B.MH,B.NP],t.zg)
 B.qx=s(["text","multiline","number","phone","datetime","emailAddress","url","visiblePassword","name","address","none","webSearch","twitter"],t.s)
 B.K3=new A.LY(null)
 B.S5=new A.B8(null)
 B.Lc=new A.Mv(null)
-B.LP=s([B.K3,B.S5,B.Lc],t.p)
-B.LQ=s([4,9,14,19],t.t)
+B.LN=s([B.K3,B.S5,B.Lc],t.p)
+B.LO=s([4,9,14,19],t.t)
 B.o4=new A.Gz(0,"named")
 B.D7=new A.Gz(1,"anonymous")
-B.M_=s([B.o4,B.D7],A.ap("B<Gz>"))
-B.MH=s([0.41233895,0.35762064,0.18051042],t.n)
-B.Ml=s([0.2126,0.7152,0.0722],t.n)
+B.LY=s([B.o4,B.D7],A.ap("B<Gz>"))
+B.MJ=s([0.41233895,0.35762064,0.18051042],t.n)
+B.Mk=s([0.2126,0.7152,0.0722],t.n)
 B.NK=s([0.01932141,0.11916382,0.95034478],t.n)
-B.M1=s([B.MH,B.Ml,B.NK],t.zg)
+B.M_=s([B.MJ,B.Mk,B.NK],t.zg)
 B.qy=s([0,4,12,1,5,13,3,7,15],t.t)
 B.a2s=new A.h9(0,1)
 B.a2x=new A.h9(0.5,1)
@@ -99108,40 +99100,44 @@ B.a2B=new A.h9(0.8875,0.25)
 B.a2z=new A.h9(0.925,0.5)
 B.a2t=new A.h9(0.9625,0.75)
 B.a2u=new A.h9(1,1)
-B.Ma=s([B.a2s,B.a2x,B.a2A,B.a2C,B.a2y,B.a2w,B.a2v,B.a2B,B.a2z,B.a2t,B.a2u],A.ap("B<h9>"))
+B.M8=s([B.a2s,B.a2x,B.a2A,B.a2C,B.a2y,B.a2w,B.a2v,B.a2B,B.a2z,B.a2t,B.a2u],A.ap("B<h9>"))
 B.cM=new A.lE(0,"left")
 B.f1=new A.lE(1,"right")
 B.b7=new A.lE(2,"center")
 B.ho=new A.lE(3,"justify")
 B.as=new A.lE(4,"start")
 B.hp=new A.lE(5,"end")
-B.Mb=s([B.cM,B.f1,B.b7,B.ho,B.as,B.hp],A.ap("B<lE>"))
+B.M9=s([B.cM,B.f1,B.b7,B.ho,B.as,B.hp],A.ap("B<lE>"))
 B.aW=new A.jd(0,"dial")
 B.bP=new A.jd(1,"input")
 B.e4=new A.jd(2,"dialOnly")
 B.cs=new A.jd(3,"inputOnly")
-B.Mc=s([B.aW,B.bP,B.e4,B.cs],A.ap("B<jd>"))
+B.Ma=s([B.aW,B.bP,B.e4,B.cs],A.ap("B<jd>"))
 B.Mt=s([2,1.13276676],t.n)
-B.Lu=s([2.18349805,1.20311921],t.n)
+B.Ls=s([2.18349805,1.20311921],t.n)
 B.No=s([2.33888662,1.28698796],t.n)
-B.Nr=s([2.48660575,1.36351941],t.n)
-B.Mg=s([2.62226596,1.44717976],t.n)
-B.Mn=s([2.7514899,1.53385819],t.n)
-B.MV=s([3.36298265,1.98288283],t.n)
+B.Ns=s([2.48660575,1.36351941],t.n)
+B.Mf=s([2.62226596,1.44717976],t.n)
+B.Mo=s([2.7514899,1.53385819],t.n)
+B.MW=s([3.36298265,1.98288283],t.n)
 B.Mw=s([4.08649929,2.23811846],t.n)
-B.MM=s([4.85481134,2.47563463],t.n)
-B.Mk=s([5.62945551,2.72948597],t.n)
+B.MO=s([4.85481134,2.47563463],t.n)
+B.Mj=s([5.62945551,2.72948597],t.n)
 B.Mu=s([6.43023796,2.98020421],t.n)
-B.qz=s([B.Mt,B.Lu,B.No,B.Nr,B.Mg,B.Mn,B.MV,B.Mw,B.MM,B.Mk,B.Mu],t.zg)
-B.Me=s(["Arial"],t.s)
-B.Mf=s([B.kI,B.kJ],A.ap("B<xB>"))
-B.Mh=s(["-apple-system","BlinkMacSystemFont"],t.s)
+B.qz=s([B.Mt,B.Ls,B.No,B.Ns,B.Mf,B.Mo,B.MW,B.Mw,B.MO,B.Mj,B.Mu],t.zg)
+B.GY=new A.aF("00:00","Daireyle birlikte nefes al\u0131p tutabilir, sonra yava\u015f\xe7a verebilirsin.")
+B.HI=new A.aF("00:28","Bir nefes daha. Acele yok.")
+B.Mc=s([B.GY,B.HI],t.eW)
+B.Md=s(["Arial"],t.s)
+B.Me=s([B.kI,B.kJ],A.ap("B<xB>"))
+B.Mg=s(["-apple-system","BlinkMacSystemFont"],t.s)
 B.qA=s(["BlinkMacSystemFont"],t.s)
-B.Mj=s([18,15,10,12,15,18,15,12,12],t.n)
-B.Mm=s(["Pzt","Sal","\xc7ar","Per","Cum","Cmt","Paz"],t.s)
-B.Ke=new A.bN(57825,"MaterialIcons",!1)
-B.Dk=new A.mh("Ayaklar yerde","Ayaklar\u0131n\u0131n zeminle temas\u0131n\u0131 hisset",B.Ke,1,"feet")
-B.qB=s([B.oh,B.Dk,B.oi,B.oj],A.ap("B<mh>"))
+B.Mi=s([18,15,10,12,15,18,15,12,12],t.n)
+B.Ml=s(["Pzt","Sal","\xc7ar","Per","Cum","Cmt","Paz"],t.s)
+B.Ht=new A.aF("00:00","Bu c\xfcmleyi i\xe7inden yava\u015f\xe7a s\xf6yleyebilirsin.")
+B.Hw=new A.aF("00:15","Her nefes veri\u015finde bir kez daha tekrarlamaya ne dersin?")
+B.Hh=new A.aF("00:30","C\xfcmlenin sende b\u0131rakt\u0131\u011f\u0131 hissi fark edebilirsin.")
+B.Mm=s([B.Ht,B.Hw,B.Hh],t.eW)
 B.Kw=new A.bN(62303,"MaterialIcons",!1)
 B.PI=new A.dR("\xc7ok zor",B.Kw,0,"veryBad")
 B.Kt=new A.bN(62299,"MaterialIcons",!1)
@@ -99153,96 +99149,11 @@ B.PL=new A.dR("\u0130yi",B.Kv,3,"good")
 B.Kx=new A.bN(62304,"MaterialIcons",!1)
 B.PK=new A.dR("\xc7ok iyi",B.Kx,4,"veryGood")
 B.fJ=s([B.PI,B.PJ,B.PM,B.PL,B.PK],A.ap("B<dR>"))
-B.eX=new A.nb("Nefes","Nefesle yeniden ba\u015fla",0,"breath")
-B.bX=s([],t.eW)
-B.S4=new A.dB("nefesine-don","Nefesine d\xf6n",3,"G\xfcn i\xe7inde sakin bir ba\u015flang\u0131\xe7",B.eX,B.bX)
-B.RV=new A.dB("dort-kose-nefesi","D\xf6rt k\xf6\u015fe nefesi",4,"Dengeni yeniden bul",B.eX,B.bX)
-B.RS=new A.dB("uzun-bir-nefes-ver","Uzun bir nefes ver",2,"Gerginli\u011fi yava\u015f\xe7a b\u0131rak",B.eX,B.bX)
-B.RW=new A.dB("gune-yumusak-basla","G\xfcne yumu\u015fak ba\u015fla",5,"Yeni g\xfcne alan a\xe7",B.eX,B.bX)
-B.h5=new A.nb("Beden taramas\u0131","Bedenini fark et",1,"bodyScan")
-B.RQ=new A.dB("ayaklardan-basa","Ayaklardan ba\u015fa",6,"Bedenini par\xe7a par\xe7a fark et",B.h5,B.bX)
-B.RT=new A.dB("omuzlari-birak","Omuzlar\u0131 b\u0131rak",3,"Biriken y\xfck\xfc hafiflet",B.h5,B.bX)
-B.RU=new A.dB("kisa-beden-molasi","K\u0131sa beden molas\u0131",2,"Masa ba\u015f\u0131nda bir nefes",B.h5,B.bX)
-B.GY=new A.aF("00:00","Rahat bir pozisyon bul. S\u0131rt \xfcst\xfc uzanabilir ya da oturabilirsin.")
-B.H_=new A.aF("00:30","G\xf6zlerini kapatabilir ya da bak\u0131\u015f\u0131n\u0131 yumu\u015fak\xe7a yere b\u0131rakabilirsin.")
-B.Hg=new A.aF("01:00","Birka\xe7 nefes boyunca nefesinin do\u011fal ritmini fark et. De\u011fi\u015ftirmeye \xe7al\u0131\u015fma.")
-B.HA=new A.aF("02:00","Bedeninin zeminle bulu\u015ftu\u011fu yerleri hisset. A\u011f\u0131rl\u0131\u011f\u0131n\u0131 yere b\u0131rak.")
-B.Hj=new A.aF("03:00","Dikkatini sol aya\u011f\u0131n\u0131n parmaklar\u0131na getir. Ne hissediyorsan onu fark et.")
-B.Ht=new A.aF("03:45","Dikkatini sol ayak taban\u0131na, topu\u011funa ve aya\u011f\u0131n\u0131n \xfcst\xfcne yay.")
-B.Hi=new A.aF("04:30","Sol bile\u011fine ve bald\u0131r\u0131na ge\xe7. S\u0131cakl\u0131k, kar\u0131ncalanma ya da hi\xe7bir \u015fey\u2026 Hepsi olabilir.")
-B.HX=new A.aF("05:15","Sol dizini ve uylu\u011funu fark et. Gerginlik varsa nefes verirken yumu\u015famas\u0131na izin ver.")
-B.Hh=new A.aF("06:00","\u015eimdi dikkatini sa\u011f aya\u011f\u0131n\u0131n parmaklar\u0131na ta\u015f\u0131.")
-B.Hq=new A.aF("06:45","Sa\u011f ayak taban\u0131n, topu\u011fun ve aya\u011f\u0131n\u0131n \xfcst\xfc.")
-B.Hb=new A.aF("07:30","Sa\u011f bile\u011fin ve bald\u0131r\u0131n.")
-B.Hc=new A.aF("08:15","Sa\u011f dizin ve uylu\u011fun. \u0130ki baca\u011f\u0131n\u0131 birlikte hissedebilirsin.")
-B.GX=new A.aF("09:00","Dikkatini kal\xe7ana getir. Seni ta\u015f\u0131yan zeminin deste\u011fini fark et.")
-B.Ha=new A.aF("09:45","Belinin alt k\u0131sm\u0131 ve s\u0131rt\u0131n. Nefesle birlikte s\u0131rt\u0131n\u0131n hafif\xe7e hareket etti\u011fini fark edebilirsin.")
-B.He=new A.aF("10:45","Karn\u0131na ge\xe7. Nefes al\u0131rken y\xfckseli\u015fini, verirken ini\u015fini izle.")
-B.HV=new A.aF("11:30","G\xf6\u011fs\xfcn. Kalbinin at\u0131\u015f\u0131n\u0131 fark edebiliyorsan onu da dinle.")
-B.Ho=new A.aF("12:15","Zihnin bir yere gittiyse sorun de\u011fil. Nazik\xe7e bedenine geri d\xf6n.")
-B.H1=new A.aF("12:45","Omuzlar\u0131na gel. Nefes verirken omuzlar\u0131n\u0131n a\u015fa\u011f\u0131 inmesine izin ver.")
-B.Hy=new A.aF("13:30","Sol kolun: \xfcst kol, dirsek, \xf6n kol ve bilek.")
-B.HC=new A.aF("14:15","Sol elin ve parmaklar\u0131n. Avu\xe7 i\xe7indeki hisleri fark et.")
-B.Hz=new A.aF("15:00","Sa\u011f kolun: \xfcst kol, dirsek, \xf6n kol ve bilek.")
-B.HD=new A.aF("15:45","Sa\u011f elin ve parmaklar\u0131n.")
-B.Hl=new A.aF("16:30","Boynuna ve ensene ge\xe7. Yumu\u015famalar\u0131 i\xe7in alan a\xe7.")
-B.HR=new A.aF("17:00","Y\xfcz\xfcn: \xe7enen, dudaklar\u0131n, yanaklar\u0131n. \xc7eneni gev\u015fet.")
-B.HL=new A.aF("17:45","G\xf6zlerinin \xe7evresi, aln\u0131n ve ba\u015f\u0131n\u0131n \xfcst\xfc.")
-B.HH=new A.aF("18:30","\u015eimdi bedenini bir b\xfct\xfcn olarak hisset. Ba\u015ftan aya\u011fa, nefes alan tek bir beden.")
-B.HO=new A.aF("19:15","Birka\xe7 derin nefes al. Parmaklar\u0131n\u0131 yava\u015f\xe7a hareket ettir.")
-B.H0=new A.aF("19:45","Haz\u0131r oldu\u011funda g\xf6zlerini a\xe7. Bu dikkati g\xfcn\xfcne ta\u015f\u0131yabilirsin.")
-B.Ls=s([B.GY,B.H_,B.Hg,B.HA,B.Hj,B.Ht,B.Hi,B.HX,B.Hh,B.Hq,B.Hb,B.Hc,B.GX,B.Ha,B.He,B.HV,B.Ho,B.H1,B.Hy,B.HC,B.Hz,B.HD,B.Hl,B.HR,B.HL,B.HH,B.HO,B.H0],t.eW)
-B.RX=new A.dB("uzun-beden-taramasi","Uzun beden taramas\u0131",20,"Ba\u015ftan aya\u011fa nazik bir yolculuk",B.h5,B.Ls)
-B.mW=new A.nb("Oturma meditasyonu","Sessizce otur",2,"sitting")
-B.HP=new A.aF("00:00","S\u0131rt\u0131n dik ama gergin olmayacak \u015fekilde otur. Ayaklar\u0131n yere bass\u0131n.")
-B.HW=new A.aF("00:30","Ellerini dizlerine ya da kuca\u011f\u0131na b\u0131rak. G\xf6zlerini kapatabilirsin.")
-B.H6=new A.aF("01:00","Dikkatini nefesine getir. Burnundan giren ve \xe7\u0131kan havay\u0131 fark et.")
-B.Hx=new A.aF("01:45","Nefesini kontrol etmeye \xe7al\u0131\u015fma. Sadece izle.")
-B.HZ=new A.aF("02:30","Zihnin da\u011f\u0131l\u0131rsa nereye gitti\u011fini fark et ve nazik\xe7e nefesine d\xf6n. Bu da prati\u011fin bir par\xe7as\u0131.")
-B.Hd=new A.aF("03:30","Bir nefes daha. Sadece bu nefes.")
-B.HN=new A.aF("04:15","Dikkatini odadaki seslere ve bedeninin tamam\u0131na a\xe7.")
-B.HT=new A.aF("04:45","Haz\u0131r oldu\u011funda g\xf6zlerini a\xe7.")
-B.N3=s([B.HP,B.HW,B.H6,B.Hx,B.HZ,B.Hd,B.HN,B.HT],t.eW)
-B.S1=new A.dB("kisa-oturma","K\u0131sa oturma meditasyonu",5,"Nefesle birka\xe7 sessiz dakika",B.mW,B.N3)
-B.HS=new A.aF("00:00","Rahat ve dik bir oturu\u015f bul. Ayaklar\u0131n yere bass\u0131n, omuzlar\u0131n gev\u015fek olsun.")
-B.Hs=new A.aF("00:45","G\xf6zlerini kapatabilir ya da bak\u0131\u015f\u0131n\u0131 \xf6n\xfcndeki bir noktaya yumu\u015fak\xe7a b\u0131rakabilirsin.")
-B.H3=new A.aF("01:30","Bedenini fark et: oturdu\u011fun yer, ayaklar\u0131n, ellerin.")
-B.Hp=new A.aF("02:30","Dikkatini nefesine getir. Nefesin en belirgin oldu\u011fu yeri bul: burun, g\xf6\u011f\xfcs ya da kar\u0131n.")
-B.HF=new A.aF("03:30","Nefes al\u0131rken ald\u0131\u011f\u0131n\u0131, verirken verdi\u011fini bil.")
-B.HY=new A.aF("05:00","Zihnin dola\u015f\u0131rsa nereye gitti\u011fini fark et. Kendini yarg\u0131lamadan nefesine d\xf6n.")
-B.Hr=new A.aF("07:00","Sessizlikte nefesinle kal.")
-B.GU=new A.aF("09:00","Dikkatini bedeninin tamam\u0131na geni\u015flet. Oturan, nefes alan bir beden.")
-B.HM=new A.aF("10:30","Bedeninde bir rahats\u0131zl\u0131k varsa onu da merakla fark et. De\u011fi\u015ftirmeye \xe7al\u0131\u015fmadan.")
-B.H2=new A.aF("12:00","\u015eimdi dikkatini seslere a\xe7. Gelen ve giden sesleri, adland\u0131rmadan dinle.")
-B.Hn=new A.aF("13:30","D\xfc\u015f\xfcnceleri de sesler gibi izleyebilirsin: gelirler, kal\u0131rlar, giderler.")
-B.H5=new A.aF("15:00","Yeniden nefesine d\xf6n. Bir \xe7apa gibi seni burada tutsun.")
-B.H4=new A.aF("17:00","Sessizlikte otur. \u015eu an, oldu\u011fu gibi.")
-B.HJ=new A.aF("18:45","Dikkatini yava\u015f\xe7a odaya geri getir. Ayaklar\u0131n\u0131 ve ellerini hisset.")
-B.HQ=new A.aF("19:30","Haz\u0131r oldu\u011funda g\xf6zlerini a\xe7. Kendine ay\u0131rd\u0131\u011f\u0131n bu zaman i\xe7in te\u015fekk\xfcr et.")
-B.Mq=s([B.HS,B.Hs,B.H3,B.Hp,B.HF,B.HY,B.Hr,B.GU,B.HM,B.H2,B.Hn,B.H5,B.H4,B.HJ,B.HQ],t.eW)
-B.S_=new A.dB("uzun-oturma","Uzun oturma meditasyonu",20,"Nefes, beden, sesler ve d\xfc\u015f\xfcnceler",B.mW,B.Mq)
-B.jc=new A.nb("Uyku \xf6ncesi","G\xfcne yava\u015f\xe7a veda et",3,"sleep")
-B.S0=new A.dB("gunu-birak","G\xfcn\xfc b\u0131rak",5,"Uykuya yumu\u015fak bir ge\xe7i\u015f",B.jc,B.bX)
-B.S3=new A.dB("yatakta-nefes","Yatakta nefes",4,"Bedenini yata\u011fa b\u0131rak",B.jc,B.bX)
-B.S2=new A.dB("sessiz-sayim","Sessiz say\u0131m",6,"Zihni yava\u015f\xe7a sustur",B.jc,B.bX)
-B.jb=new A.nb("Stres an\u0131","Zor bir anda nefes al",4,"stress")
-B.RZ=new A.dB("hemen-simdi","Hemen \u015fimdi",1,"Bir dakikal\u0131k ilk yard\u0131m",B.jb,B.bX)
-B.GZ=new A.aF("00:00","Ayaklar\u0131n\u0131 yere d\xfcz bir \u015fekilde bas. Oturuyor ya da ayakta olabilirsin.")
-B.Hk=new A.aF("00:20","Ayak tabanlar\u0131n\u0131n zeminle temas\u0131n\u0131 fark et: topuklar, parmaklar, aya\u011f\u0131n\u0131n kenarlar\u0131.")
-B.Hu=new A.aF("00:50","A\u011f\u0131rl\u0131\u011f\u0131n\u0131 hafif\xe7e \xf6ne, arkaya, sa\u011fa ve sola kayd\u0131r. Sonra ortada dur.")
-B.HI=new A.aF("01:20","Zeminin seni ta\u015f\u0131d\u0131\u011f\u0131n\u0131 hisset. A\u011f\u0131rl\u0131\u011f\u0131n\u0131 ona b\u0131rak.")
-B.HK=new A.aF("01:50","Nefes verirken bedeninin ayaklar\u0131ndan a\u015fa\u011f\u0131 do\u011fru a\u011f\u0131rla\u015ft\u0131\u011f\u0131n\u0131 hayal et.")
-B.HE=new A.aF("02:20","\u015eu an buradas\u0131n. Ayaklar\u0131n yerde, nefesin seninle.")
-B.HB=new A.aF("02:45","Bu hissi g\xfcn\xfcne ta\u015f\u0131.")
-B.MY=s([B.GZ,B.Hk,B.Hu,B.HI,B.HK,B.HE,B.HB],t.eW)
-B.RY=new A.dB("ayaklar-yerde","Ayaklar yerde",3,"Yere ba\u011flanarak sakinle\u015f",B.jb,B.MY)
-B.RR=new A.dB("firtinadan-sonra","F\u0131rt\u0131nadan sonra",4,"Kendine \u015fefkatle d\xf6n",B.jb,B.bX)
-B.qC=s([B.S4,B.RV,B.RS,B.RW,B.RQ,B.RT,B.RU,B.RX,B.S1,B.S_,B.S0,B.S3,B.S2,B.RZ,B.RY,B.RR],A.ap("B<dB>"))
 B.bD=new A.kk(0,"label")
 B.bm=new A.kk(1,"avatar")
 B.ct=new A.kk(2,"deleteIcon")
-B.Mo=s([B.bD,B.bm,B.ct],A.ap("B<kk>"))
-B.Mp=s(["Noto Color Emoji","Noto Sans Symbols","Noto Sans SC","Noto Sans TC","Noto Sans HK","Noto Sans JP","Noto Sans KR"],t.s)
+B.Mp=s([B.bD,B.bm,B.ct],A.ap("B<kk>"))
+B.Mq=s(["Noto Color Emoji","Noto Sans Symbols","Noto Sans SC","Noto Sans TC","Noto Sans HK","Noto Sans JP","Noto Sans KR"],t.s)
 B.da=s([1116352408,1899447441,3049323471,3921009573,961987163,1508970993,2453635748,2870763221,3624381080,310598401,607225278,1426881987,1925078388,2162078206,2614888103,3248222580,3835390401,4022224774,264347078,604807628,770255983,1249150122,1555081692,1996064986,2554220882,2821834349,2952996808,3210313671,3336571891,3584528711,113926993,338241895,666307205,773529912,1294757372,1396182291,1695183700,1986661051,2177026350,2456956037,2730485921,2820302411,3259730800,3345764771,3516065817,3600352804,4094571909,275423344,430227734,506948616,659060556,883997877,958139571,1322822218,1537002063,1747873779,1955562222,2024104815,2227730452,2361852424,2428436474,2756734187,3204031479,3329325298],t.t)
 B.Cj=new A.bb(0,0)
 B.Cn=new A.bb(1,0)
@@ -99283,18 +99194,22 @@ B.dm=new A.eO(10,"container")
 B.Mv=s([B.aS,B.bn,B.ap,B.bv,B.bw,B.bx,B.aq,B.ba,B.cf,B.cg,B.dm],A.ap("B<eO>"))
 B.NQ=new A.l8("en",null,"US")
 B.mp=s([B.NQ],t.ss)
-B.qD=s([0,41,61,101,131,181,251,301,360],t.n)
+B.qB=s([0,41,61,101,131,181,251,301,360],t.n)
 B.a2h=new A.lT(0,0)
 B.a2m=new A.lT(1,0.05)
 B.a2k=new A.lT(3,0.08)
 B.a2l=new A.lT(6,0.11)
 B.a2j=new A.lT(8,0.12)
 B.a2i=new A.lT(12,0.14)
-B.qE=s([B.a2h,B.a2m,B.a2k,B.a2l,B.a2j,B.a2i],A.ap("B<lT>"))
-B.qF=s([0,21,51,121,151,191,271,321,360],t.n)
+B.qC=s([B.a2h,B.a2m,B.a2k,B.a2l,B.a2j,B.a2i],A.ap("B<lT>"))
+B.qD=s([0,21,51,121,151,191,271,321,360],t.n)
 B.eQ=new A.q5(0,"portrait")
 B.j7=new A.q5(1,"landscape")
-B.qG=s([B.eQ,B.j7],A.ap("B<q5>"))
+B.qE=s([B.eQ,B.j7],A.ap("B<q5>"))
+B.Hf=new A.aF("00:00","Ayaklar\u0131n\u0131 yere bas\u0131p zemini hissedebilirsin.")
+B.HC=new A.aF("00:15","Topuklar\u0131n\u0131, parmaklar\u0131n\u0131 ve aya\u011f\u0131n\u0131n kenarlar\u0131n\u0131 fark etmeye ne dersin?")
+B.HQ=new A.aF("00:30","Zemin seni ta\u015f\u0131yor. \u015eu an buradas\u0131n.")
+B.MF=s([B.Hf,B.HC,B.HQ],t.eW)
 B.Kp=new A.bN(61703,"MaterialIcons",!1)
 B.KM=new A.eA(B.Kp,null,null,null,null)
 B.PZ=new A.uf(B.KM,"Ana Sayfa",null)
@@ -99304,12 +99219,12 @@ B.Q_=new A.uf(B.KG,"Pratikler",null)
 B.Km=new A.bN(61075,"MaterialIcons",!1)
 B.KE=new A.eA(B.Km,null,null,null,null)
 B.PY=new A.uf(B.KE,"G\xfcnl\xfck",null)
-B.ME=s([B.PZ,B.Q_,B.PY],t.p)
+B.MG=s([B.PZ,B.Q_,B.PY],t.p)
 B.Dw=new A.JO(2,"outer")
 B.p6=new A.t(0.09803921568627451,0,0,0,B.f)
 B.i=new A.h(0,0)
 B.DS=new A.dK(0.2,B.Dw,B.p6,B.i,11)
-B.MG=s([B.DS],t.sq)
+B.MI=s([B.DS],t.sq)
 B.a0b=new A.bb(0,5)
 B.a03=new A.bb(0,10)
 B.a04=new A.bb(0,15)
@@ -99321,26 +99236,25 @@ B.a09=new A.bb(0,40)
 B.a0a=new A.bb(0,45)
 B.a0c=new A.bb(0,50)
 B.a0d=new A.bb(0,55)
-B.MI=s([B.Cj,B.a0b,B.a03,B.a04,B.a05,B.a06,B.a07,B.a08,B.a09,B.a0a,B.a0c,B.a0d],t.JN)
+B.MK=s([B.Cj,B.a0b,B.a03,B.a04,B.a05,B.a06,B.a07,B.a08,B.a09,B.a0a,B.a0c,B.a0d],t.JN)
 B.BT=new A.CR(0,"left")
 B.BU=new A.CR(1,"right")
-B.MJ=s([B.BT,B.BU],A.ap("B<CR>"))
-B.ML=s(["Pazartesi","Sal\u0131","\xc7ar\u015famba","Per\u015fembe","Cuma","Cumartesi","Pazar"],t.s)
+B.ML=s([B.BT,B.BU],A.ap("B<CR>"))
+B.MN=s(["Pazartesi","Sal\u0131","\xc7ar\u015famba","Per\u015fembe","Cuma","Cumartesi","Pazar"],t.s)
 B.aa=new A.D3(0,"upstream")
-B.MN=s([B.aa,B.m],A.ap("B<D3>"))
+B.MP=s([B.aa,B.m],A.ap("B<D3>"))
 B.at=new A.D8(0,"rtl")
 B.V=new A.D8(1,"ltr")
 B.mr=s([B.at,B.V],A.ap("B<D8>"))
 B.Fd=new A.t3(0,"auto")
 B.Fe=new A.t3(1,"full")
 B.Ff=new A.t3(2,"chromium")
-B.MS=s([B.Fd,B.Fe,B.Ff],A.ap("B<t3>"))
-B.H8=new A.aF("00:00","Ayaklar\u0131n\u0131 yere bas. Zemini hisset.")
-B.Hw=new A.aF("00:15","Topuklar\u0131n\u0131, parmaklar\u0131n\u0131 ve aya\u011f\u0131n\u0131n kenarlar\u0131n\u0131 fark et.")
-B.HU=new A.aF("00:30","Zemin seni ta\u015f\u0131yor. \u015eu an buradas\u0131n.")
-B.MU=s([B.H8,B.Hw,B.HU],t.eW)
+B.MU=s([B.Fd,B.Fe,B.Ff],A.ap("B<t3>"))
+B.Ke=new A.bN(57825,"MaterialIcons",!1)
+B.Dk=new A.mh("Ayaklar yerde","Ayaklar\u0131n\u0131n zeminle temas\u0131n\u0131 hissetmek",B.Ke,1,"feet")
+B.qG=s([B.oh,B.Dk,B.oj,B.oi],A.ap("B<mh>"))
 B.bu=new A.fn(1,"fuchsia")
-B.MX=s([B.ak,B.bu,B.R,B.bk,B.aQ,B.bl],A.ap("B<fn>"))
+B.MY=s([B.ak,B.bu,B.R,B.bk,B.aQ,B.bl],A.ap("B<fn>"))
 B.CN=new A.vP(0,"topLeft")
 B.CQ=new A.vP(3,"bottomRight")
 B.a2a=new A.lS(B.CN,B.CQ)
@@ -99353,12 +99267,97 @@ B.MZ=s([B.a2a,B.a2d,B.a2b,B.a2c],A.ap("B<lS>"))
 B.N0=s([35,30,20,25,30,35,30,25,25],t.n)
 B.fb=new A.kn(0,"hour")
 B.ke=new A.kn(1,"minute")
-B.qI=s([B.fb,B.ke],A.ap("B<kn>"))
-B.N4=s(["click","scroll"],t.s)
+B.qH=s([B.fb,B.ke],A.ap("B<kn>"))
+B.N3=s(["click","scroll"],t.s)
 B.E4=new A.rR()
 B.jn=new A.P0(1,"page")
 B.jo=new A.eI(B.bF,B.jn)
-B.N5=s([B.E4,B.jo],A.ap("B<b5>"))
+B.N4=s([B.E4,B.jo],A.ap("B<b5>"))
+B.eX=new A.nb("Nefes","Nefesle yeniden ba\u015flamak",0,"breath")
+B.bX=s([],t.eW)
+B.RV=new A.dB("nefesine-don","Nefesine d\xf6n",3,"G\xfcn i\xe7inde sakin bir ba\u015flang\u0131\xe7",B.eX,B.bX)
+B.S2=new A.dB("dort-kose-nefesi","D\xf6rt k\xf6\u015fe nefesi",4,"Dengeni yeniden bulmak i\xe7in",B.eX,B.bX)
+B.S3=new A.dB("uzun-bir-nefes-ver","Uzun bir nefes ver",2,"Gerginli\u011fi yava\u015f\xe7a b\u0131rakmak i\xe7in",B.eX,B.bX)
+B.RR=new A.dB("gune-yumusak-basla","G\xfcne yumu\u015fak ba\u015fla",5,"Yeni g\xfcne alan a\xe7mak i\xe7in",B.eX,B.bX)
+B.h5=new A.nb("Beden taramas\u0131","Bedenini fark etmek",1,"bodyScan")
+B.RW=new A.dB("ayaklardan-basa","Ayaklardan ba\u015fa",6,"Bedenini par\xe7a par\xe7a fark etmek i\xe7in",B.h5,B.bX)
+B.S1=new A.dB("omuzlari-birak","Omuzlar\u0131 b\u0131rak",3,"Biriken y\xfck\xfc hafifletmek i\xe7in",B.h5,B.bX)
+B.S0=new A.dB("kisa-beden-molasi","K\u0131sa beden molas\u0131",2,"Masa ba\u015f\u0131nda bir nefes",B.h5,B.bX)
+B.HS=new A.aF("00:00","Kendine rahat bir pozisyon bulabilirsin; s\u0131rt \xfcst\xfc uzanmak da oturmak da olur.")
+B.H1=new A.aF("00:30","G\xf6zlerini kapatabilir ya da bak\u0131\u015f\u0131n\u0131 yumu\u015fak\xe7a yere b\u0131rakabilirsin.")
+B.HB=new A.aF("01:00","Birka\xe7 nefes boyunca nefesinin do\u011fal ritmini fark etmeye ne dersin? Onu de\u011fi\u015ftirmene gerek yok.")
+B.Hk=new A.aF("02:00","Bedeninin zeminle bulu\u015ftu\u011fu yerleri hissedebilirsin. A\u011f\u0131rl\u0131\u011f\u0131n yava\u015f\xe7a yere b\u0131rak\u0131labilir.")
+B.Hm=new A.aF("03:00","Dikkatini yava\u015f\xe7a sol aya\u011f\u0131n\u0131n parmaklar\u0131na getirebilirsin. Orada ne varsa, oldu\u011fu gibi kalabilir.")
+B.HG=new A.aF("03:45","Dikkatin sol ayak taban\u0131na, topu\u011funa ve aya\u011f\u0131n\u0131n \xfcst\xfcne yava\u015f\xe7a yay\u0131labilir.")
+B.Hx=new A.aF("04:30","\u015eimdi sol bile\u011fine ve bald\u0131r\u0131na ge\xe7ebilirsin. S\u0131cakl\u0131k, kar\u0131ncalanma ya da hi\xe7bir \u015fey\u2026 Hepsi olabilir.")
+B.H_=new A.aF("05:15","Sol dizini ve uylu\u011funu fark edebilirsin. Gerginlik varsa nefes verirken biraz yumu\u015fayabilir.")
+B.H8=new A.aF("06:00","\u015eimdi dikkatini yava\u015f\xe7a sa\u011f aya\u011f\u0131n\u0131n parmaklar\u0131na ta\u015f\u0131yabilirsin.")
+B.Hj=new A.aF("06:45","Sa\u011f ayak taban\u0131n, topu\u011fun ve aya\u011f\u0131n\u0131n \xfcst\xfc.")
+B.H5=new A.aF("07:30","Sa\u011f bile\u011fin ve bald\u0131r\u0131n.")
+B.H6=new A.aF("08:15","Sa\u011f dizin ve uylu\u011fun. \u0130ki baca\u011f\u0131n\u0131 birlikte hissedebilirsin.")
+B.HZ=new A.aF("09:00","Dikkatini yava\u015f\xe7a kal\xe7ana getirebilirsin. Seni ta\u015f\u0131yan zeminin deste\u011fi orada.")
+B.H4=new A.aF("09:45","Belinin alt k\u0131sm\u0131 ve s\u0131rt\u0131n. Nefesle birlikte s\u0131rt\u0131n\u0131n hafif\xe7e hareket etti\u011fini fark edebilirsin.")
+B.Hy=new A.aF("10:45","Dikkatin karn\u0131na ge\xe7ebilir. Nefes al\u0131rken y\xfckseli\u015fini, verirken ini\u015fini izlemeye ne dersin?")
+B.HP=new A.aF("11:30","G\xf6\u011fs\xfcn. Kalbinin at\u0131\u015f\u0131n\u0131 fark edebiliyorsan onu da dinleyebilirsin.")
+B.HW=new A.aF("12:15","Zihnin bir yere gittiyse sorun de\u011fil. Nazik\xe7e bedenine geri d\xf6nebilirsin.")
+B.HT=new A.aF("12:45","\u015eimdi omuzlar\u0131na gelebilirsin. Nefes verirken omuzlar\u0131n kendili\u011finden biraz a\u015fa\u011f\u0131 inebilir.")
+B.Hq=new A.aF("13:30","Sol kolun: \xfcst kol, dirsek, \xf6n kol ve bilek.")
+B.HJ=new A.aF("14:15","Sol elin ve parmaklar\u0131n. Avu\xe7 i\xe7indeki hisleri fark edebilirsin.")
+B.Hs=new A.aF("15:00","Sa\u011f kolun: \xfcst kol, dirsek, \xf6n kol ve bilek.")
+B.HD=new A.aF("15:45","Sa\u011f elin ve parmaklar\u0131n.")
+B.GZ=new A.aF("16:30","Dikkatin boynuna ve ensene ge\xe7ebilir. Oralar\u0131n yumu\u015famas\u0131na alan tan\u0131yabilirsin.")
+B.H0=new A.aF("17:00","Y\xfcz\xfcn: \xe7enen, dudaklar\u0131n, yanaklar\u0131n. \xc7enen biraz gev\u015feyebilir.")
+B.HO=new A.aF("17:45","G\xf6zlerinin \xe7evresi, aln\u0131n ve ba\u015f\u0131n\u0131n \xfcst\xfc.")
+B.GU=new A.aF("18:30","\u015eimdi bedenini bir b\xfct\xfcn olarak hissetmeye ne dersin? Ba\u015ftan aya\u011fa, nefes alan tek bir beden.")
+B.HR=new A.aF("19:15","\u0130stersen birka\xe7 derin nefes al\u0131p parmaklar\u0131n\u0131 yava\u015f\xe7a hareket ettirebilirsin.")
+B.GX=new A.aF("19:45","Haz\u0131r oldu\u011funda g\xf6zlerini a\xe7abilirsin. Bu dikkati g\xfcn\xfcne de ta\u015f\u0131yabilirsin.")
+B.N6=s([B.HS,B.H1,B.HB,B.Hk,B.Hm,B.HG,B.Hx,B.H_,B.H8,B.Hj,B.H5,B.H6,B.HZ,B.H4,B.Hy,B.HP,B.HW,B.HT,B.Hq,B.HJ,B.Hs,B.HD,B.GZ,B.H0,B.HO,B.GU,B.HR,B.GX],t.eW)
+B.S4=new A.dB("uzun-beden-taramasi","Uzun beden taramas\u0131",20,"Ba\u015ftan aya\u011fa nazik bir yolculuk",B.h5,B.N6)
+B.mW=new A.nb("Oturma meditasyonu","Sessizce oturmak",2,"sitting")
+B.Hi=new A.aF("00:00","S\u0131rt\u0131n dik ama gergin olmayacak \u015fekilde oturabilirsin. Ayaklar\u0131n yere rahat\xe7a basabilir.")
+B.Ho=new A.aF("00:30","Ellerin dizlerinde ya da kuca\u011f\u0131nda dinlenebilir. \u0130stersen g\xf6zlerini kapatabilirsin.")
+B.HY=new A.aF("01:00","Dikkatini yava\u015f\xe7a nefesine getirebilirsin. Burnundan giren ve \xe7\u0131kan havay\u0131 fark etmeye ne dersin?")
+B.HH=new A.aF("01:45","Nefesini kontrol etmene gerek yok. Sadece izleyebilirsin.")
+B.H2=new A.aF("02:30","Zihnin da\u011f\u0131l\u0131rsa nereye gitti\u011fini fark edip nazik\xe7e nefesine d\xf6nebilirsin. Bu da prati\u011fin bir par\xe7as\u0131.")
+B.H7=new A.aF("03:30","Bir nefes daha. Sadece bu nefes.")
+B.GV=new A.aF("04:15","Dikkatini yava\u015f\xe7a odadaki seslere ve bedeninin tamam\u0131na a\xe7abilirsin.")
+B.HA=new A.aF("04:45","Haz\u0131r oldu\u011funda g\xf6zlerini a\xe7abilirsin.")
+B.Mx=s([B.Hi,B.Ho,B.HY,B.HH,B.H2,B.H7,B.GV,B.HA],t.eW)
+B.RY=new A.dB("kisa-oturma","K\u0131sa oturma meditasyonu",5,"Nefesle birka\xe7 sessiz dakika",B.mW,B.Mx)
+B.HN=new A.aF("00:00","Kendine rahat ve dik bir oturu\u015f bulabilirsin. Ayaklar\u0131n yere basabilir, omuzlar\u0131n gev\u015feyebilir.")
+B.Hl=new A.aF("00:45","G\xf6zlerini kapatabilir ya da bak\u0131\u015f\u0131n\u0131 \xf6n\xfcndeki bir noktaya yumu\u015fak\xe7a b\u0131rakabilirsin.")
+B.Hn=new A.aF("01:30","Bedenini fark etmeye ne dersin? Oturdu\u011fun yer, ayaklar\u0131n, ellerin.")
+B.Hz=new A.aF("02:30","Dikkatini yava\u015f\xe7a nefesine getirebilirsin. Nefesin en belirgin oldu\u011fu yer neresi? Burun, g\xf6\u011f\xfcs ya da kar\u0131n.")
+B.Ha=new A.aF("03:30","Nefes al\u0131rken ald\u0131\u011f\u0131n\u0131, verirken verdi\u011fini fark edebilirsin.")
+B.Hg=new A.aF("05:00","Zihnin dola\u015f\u0131rsa nereye gitti\u011fini fark edebilirsin. Kendini yarg\u0131lamadan nefesine d\xf6nmen yeterli.")
+B.HK=new A.aF("07:00","Sessizlikte bir s\xfcre nefesinle kalabilirsin.")
+B.Hb=new A.aF("09:00","Dikkatini yava\u015f\xe7a bedeninin tamam\u0131na geni\u015fletebilirsin. Oturan, nefes alan bir beden.")
+B.GW=new A.aF("10:30","Bedeninde bir rahats\u0131zl\u0131k varsa onu da merakla fark edebilirsin. De\u011fi\u015ftirmeye \xe7al\u0131\u015fmadan.")
+B.HV=new A.aF("12:00","\u015eimdi dikkatini seslere a\xe7abilirsin. Gelen ve giden sesleri adland\u0131rmadan dinlemeye ne dersin?")
+B.Hd=new A.aF("13:30","D\xfc\u015f\xfcnceleri de sesler gibi izleyebilirsin: gelirler, kal\u0131rlar, giderler.")
+B.Hv=new A.aF("15:00","Yeniden nefesine d\xf6nebilirsin. Bir \xe7apa gibi seni burada tutabilir.")
+B.H3=new A.aF("17:00","Bir s\xfcre sessizlikte oturabilirsin. \u015eu an, oldu\u011fu gibi.")
+B.Hr=new A.aF("18:45","Dikkatini yava\u015f\xe7a odaya geri getirebilirsin. Ayaklar\u0131n\u0131 ve ellerini hissetmeye ne dersin?")
+B.HU=new A.aF("19:30","Haz\u0131r oldu\u011funda g\xf6zlerini a\xe7abilirsin. Kendine ay\u0131rd\u0131\u011f\u0131n bu zaman i\xe7in kendine te\u015fekk\xfcr edebilirsin.")
+B.Lp=s([B.HN,B.Hl,B.Hn,B.Hz,B.Ha,B.Hg,B.HK,B.Hb,B.GW,B.HV,B.Hd,B.Hv,B.H3,B.Hr,B.HU],t.eW)
+B.RT=new A.dB("uzun-oturma","Uzun oturma meditasyonu",20,"Nefes, beden, sesler ve d\xfc\u015f\xfcnceler",B.mW,B.Lp)
+B.jc=new A.nb("Uyku \xf6ncesi","G\xfcne yava\u015f\xe7a veda etmek",3,"sleep")
+B.RX=new A.dB("gunu-birak","G\xfcn\xfc b\u0131rak",5,"Uykuya yumu\u015fak bir ge\xe7i\u015f",B.jc,B.bX)
+B.RZ=new A.dB("yatakta-nefes","Yatakta nefes",4,"Bedenini yata\u011fa b\u0131rakmak i\xe7in",B.jc,B.bX)
+B.RQ=new A.dB("sessiz-sayim","Sessiz say\u0131m",6,"Zihni yava\u015f\xe7a dinlendirmek i\xe7in",B.jc,B.bX)
+B.jb=new A.nb("Stres an\u0131","Zor bir anda nefese d\xf6nmek",4,"stress")
+B.S_=new A.dB("hemen-simdi","Hemen \u015fimdi",1,"Bir dakikal\u0131k ilk yard\u0131m",B.jb,B.bX)
+B.Hc=new A.aF("00:00","Ayaklar\u0131n\u0131 yere d\xfcz bir \u015fekilde basabilirsin. Oturuyor ya da ayakta olman fark etmez.")
+B.HX=new A.aF("00:20","Ayak tabanlar\u0131n\u0131n zeminle temas\u0131n\u0131 fark etmeye ne dersin? Topuklar, parmaklar, aya\u011f\u0131n\u0131n kenarlar\u0131.")
+B.HM=new A.aF("00:50","\u0130stersen a\u011f\u0131rl\u0131\u011f\u0131n\u0131 hafif\xe7e \xf6ne, arkaya, sa\u011fa ve sola kayd\u0131rabilir, sonra ortada dinlenebilirsin.")
+B.HE=new A.aF("01:20","Zemin seni ta\u015f\u0131yor. A\u011f\u0131rl\u0131\u011f\u0131n\u0131 ona b\u0131rakabilirsin.")
+B.He=new A.aF("01:50","Nefes verirken bedeninin ayaklar\u0131ndan a\u015fa\u011f\u0131 do\u011fru a\u011f\u0131rla\u015ft\u0131\u011f\u0131n\u0131 hayal edebilirsin.")
+B.HF=new A.aF("02:20","\u015eu an buradas\u0131n. Ayaklar\u0131n yerde, nefesin seninle.")
+B.Hu=new A.aF("02:45","Bu hissi g\xfcn\xfcne ta\u015f\u0131yabilirsin.")
+B.Mn=s([B.Hc,B.HX,B.HM,B.HE,B.He,B.HF,B.Hu],t.eW)
+B.RU=new A.dB("ayaklar-yerde","Ayaklar yerde",3,"Yere ba\u011flanarak sakinle\u015fmek i\xe7in",B.jb,B.Mn)
+B.RS=new A.dB("firtinadan-sonra","F\u0131rt\u0131nadan sonra",4,"Kendine \u015fefkatle d\xf6nmek i\xe7in",B.jb,B.bX)
+B.qI=s([B.RV,B.S2,B.S3,B.RR,B.RW,B.S1,B.S0,B.S4,B.RY,B.RT,B.RX,B.RZ,B.RQ,B.S_,B.RU,B.RS],A.ap("B<dB>"))
 B.Nf=s([],t.QP)
 B.Nc=s([],t.sq)
 B.qK=s([],A.ap("B<aYi>"))
@@ -99380,19 +99379,20 @@ B.N8=s([],t.t)
 B.qJ=s([],t.ee)
 B.Nk=s([],t.XS)
 B.Nq=s([B.nC,B.Cl,B.Cm],t.JN)
+B.Hp=new A.aF("00:00","G\xf6zlerini kapatabilir ve bu g\xf6r\xfcnt\xfcy\xfc zihninde canland\u0131rabilirsin.")
+B.H9=new A.aF("00:15","Renklerini, \u0131\u015f\u0131\u011f\u0131n\u0131 ve seslerini fark edebilirsin.")
+B.HL=new A.aF("00:30","Bu yerin sakinli\u011fini bedeninde hissetmeye ne dersin?")
+B.Nr=s([B.Hp,B.H9,B.HL],t.eW)
 B.Qm=new A.h(0,2)
 B.DR=new A.dK(0.75,B.ed,B.p6,B.Qm,1.5)
-B.Ns=s([B.DR],t.sq)
-B.Nt=s([B.nD,B.Cn,B.Cp,B.Cq,B.Cr,B.Cs,B.Ct,B.Cu,B.Cv,B.Cw,B.nC,B.Ck],t.JN)
-B.H7=new A.aF("00:00","Daireyle birlikte nefes al, tut ve yava\u015f\xe7a ver.")
-B.HG=new A.aF("00:28","Bir nefes daha. Acele yok.")
-B.Ny=s([B.H7,B.HG],t.eW)
+B.Nt=s([B.DR],t.sq)
+B.Nu=s([B.nD,B.Cn,B.Cp,B.Cq,B.Cr,B.Cs,B.Ct,B.Cu,B.Cv,B.Cw,B.nC,B.Ck],t.JN)
 B.fL=s([B.ds,B.cZ,B.hz,B.hA,B.kH],t.QP)
 B.Nz=s([B.eb,B.hB,B.oo,B.hC,B.op],A.ap("B<jw>"))
-B.M5=s([0.001200833568784504,0.002389694492170889,0.0002795742885861124],t.n)
-B.N6=s([0.0005891086651375999,0.0029785502573438758,0.0003270666104008398],t.n)
-B.Mi=s([0.00010146692491640572,0.0005364214359186694,0.0032979401770712076],t.n)
-B.NC=s([B.M5,B.N6,B.Mi],t.zg)
+B.M3=s([0.001200833568784504,0.002389694492170889,0.0002795742885861124],t.n)
+B.N5=s([0.0005891086651375999,0.0029785502573438758,0.0003270666104008398],t.n)
+B.Mh=s([0.00010146692491640572,0.0005364214359186694,0.0032979401770712076],t.n)
+B.NC=s([B.M3,B.N5,B.Mh],t.zg)
 B.ND=s([45,95,45,20,45,90,45,45,45],t.n)
 B.NE=s([120,120,20,45,20,15,20,120,120],t.n)
 B.NF=s(["Ocak","\u015eubat","Mart","Nisan","May\u0131s","Haziran","Temmuz","A\u011fustos","Eyl\xfcl","Ekim","Kas\u0131m","Aral\u0131k"],t.s)
@@ -99406,8 +99406,8 @@ B.mM=new A.hz(6,"scrollLockModifier")
 B.mN=new A.hz(7,"functionModifier")
 B.wU=new A.hz(8,"symbolModifier")
 B.qM=s([B.eJ,B.eK,B.eL,B.eM,B.mK,B.mL,B.mM,B.mN,B.wU],A.ap("B<hz>"))
-B.NH=s([B.eX,B.h5,B.mW,B.jc,B.jb],A.ap("B<nb>"))
 B.mt=s([!0,!1],t.HZ)
+B.NH=s([B.eX,B.h5,B.mW,B.jc,B.jb],A.ap("B<nb>"))
 B.Fz=new A.t(0.14901960784313725,0,0,0,B.f)
 B.wY=new A.h(0,3)
 B.DT=new A.dK(0,B.ed,B.Fz,B.wY,8)
@@ -99989,82 +99989,82 @@ B.mJ=new A.bQ(B.br,[],A.ap("bQ<y,@>"))
 B.wM=new A.bQ(B.br,[],A.ap("bQ<CS,@>"))
 B.Ps=new A.bQ(B.br,[],A.ap("bQ<hM,cT>"))
 B.wL=new A.bQ(B.br,[],A.ap("bQ<hM,pn<cT>>"))
-B.LI=s([42,null,null,8589935146],t.Z)
-B.LJ=s([43,null,null,8589935147],t.Z)
-B.LK=s([45,null,null,8589935149],t.Z)
-B.LL=s([46,null,null,8589935150],t.Z)
-B.LM=s([47,null,null,8589935151],t.Z)
-B.LN=s([48,null,null,8589935152],t.Z)
-B.LO=s([49,null,null,8589935153],t.Z)
-B.LR=s([50,null,null,8589935154],t.Z)
-B.LS=s([51,null,null,8589935155],t.Z)
-B.LT=s([52,null,null,8589935156],t.Z)
-B.LU=s([53,null,null,8589935157],t.Z)
-B.LV=s([54,null,null,8589935158],t.Z)
-B.LW=s([55,null,null,8589935159],t.Z)
-B.LX=s([56,null,null,8589935160],t.Z)
-B.LZ=s([57,null,null,8589935161],t.Z)
-B.MO=s([8589934852,8589934852,8589934853,null],t.Z)
-B.Lx=s([4294967555,null,4294967555,null],t.Z)
-B.Ly=s([4294968065,null,null,8589935154],t.Z)
-B.Lz=s([4294968066,null,null,8589935156],t.Z)
-B.LA=s([4294968067,null,null,8589935158],t.Z)
-B.LB=s([4294968068,null,null,8589935160],t.Z)
-B.LG=s([4294968321,null,null,8589935157],t.Z)
-B.MP=s([8589934848,8589934848,8589934849,null],t.Z)
-B.Lw=s([4294967423,null,null,8589935150],t.Z)
-B.LC=s([4294968069,null,null,8589935153],t.Z)
-B.Lv=s([4294967309,null,null,8589935117],t.Z)
-B.LD=s([4294968070,null,null,8589935159],t.Z)
-B.LH=s([4294968327,null,null,8589935152],t.Z)
-B.MQ=s([8589934854,8589934854,8589934855,null],t.Z)
-B.LE=s([4294968071,null,null,8589935155],t.Z)
-B.LF=s([4294968072,null,null,8589935161],t.Z)
-B.MR=s([8589934850,8589934850,8589934851,null],t.Z)
-B.wO=new A.d7(["*",B.LI,"+",B.LJ,"-",B.LK,".",B.LL,"/",B.LM,"0",B.LN,"1",B.LO,"2",B.LR,"3",B.LS,"4",B.LT,"5",B.LU,"6",B.LV,"7",B.LW,"8",B.LX,"9",B.LZ,"Alt",B.MO,"AltGraph",B.Lx,"ArrowDown",B.Ly,"ArrowLeft",B.Lz,"ArrowRight",B.LA,"ArrowUp",B.LB,"Clear",B.LG,"Control",B.MP,"Delete",B.Lw,"End",B.LC,"Enter",B.Lv,"Home",B.LD,"Insert",B.LH,"Meta",B.MQ,"PageDown",B.LE,"PageUp",B.LF,"Shift",B.MR],A.ap("d7<y,S<m?>>"))
-B.LY=s([B.qU,null,null,B.wA],t.L)
+B.LG=s([42,null,null,8589935146],t.Z)
+B.LH=s([43,null,null,8589935147],t.Z)
+B.LI=s([45,null,null,8589935149],t.Z)
+B.LJ=s([46,null,null,8589935150],t.Z)
+B.LK=s([47,null,null,8589935151],t.Z)
+B.LL=s([48,null,null,8589935152],t.Z)
+B.LM=s([49,null,null,8589935153],t.Z)
+B.LP=s([50,null,null,8589935154],t.Z)
+B.LQ=s([51,null,null,8589935155],t.Z)
+B.LR=s([52,null,null,8589935156],t.Z)
+B.LS=s([53,null,null,8589935157],t.Z)
+B.LT=s([54,null,null,8589935158],t.Z)
+B.LU=s([55,null,null,8589935159],t.Z)
+B.LV=s([56,null,null,8589935160],t.Z)
+B.LX=s([57,null,null,8589935161],t.Z)
+B.MQ=s([8589934852,8589934852,8589934853,null],t.Z)
+B.Lv=s([4294967555,null,4294967555,null],t.Z)
+B.Lw=s([4294968065,null,null,8589935154],t.Z)
+B.Lx=s([4294968066,null,null,8589935156],t.Z)
+B.Ly=s([4294968067,null,null,8589935158],t.Z)
+B.Lz=s([4294968068,null,null,8589935160],t.Z)
+B.LE=s([4294968321,null,null,8589935157],t.Z)
+B.MR=s([8589934848,8589934848,8589934849,null],t.Z)
+B.Lu=s([4294967423,null,null,8589935150],t.Z)
+B.LA=s([4294968069,null,null,8589935153],t.Z)
+B.Lt=s([4294967309,null,null,8589935117],t.Z)
+B.LB=s([4294968070,null,null,8589935159],t.Z)
+B.LF=s([4294968327,null,null,8589935152],t.Z)
+B.MS=s([8589934854,8589934854,8589934855,null],t.Z)
+B.LC=s([4294968071,null,null,8589935155],t.Z)
+B.LD=s([4294968072,null,null,8589935161],t.Z)
+B.MT=s([8589934850,8589934850,8589934851,null],t.Z)
+B.wO=new A.d7(["*",B.LG,"+",B.LH,"-",B.LI,".",B.LJ,"/",B.LK,"0",B.LL,"1",B.LM,"2",B.LP,"3",B.LQ,"4",B.LR,"5",B.LS,"6",B.LT,"7",B.LU,"8",B.LV,"9",B.LX,"Alt",B.MQ,"AltGraph",B.Lv,"ArrowDown",B.Lw,"ArrowLeft",B.Lx,"ArrowRight",B.Ly,"ArrowUp",B.Lz,"Clear",B.LE,"Control",B.MR,"Delete",B.Lu,"End",B.LA,"Enter",B.Lt,"Home",B.LB,"Insert",B.LF,"Meta",B.MS,"PageDown",B.LC,"PageUp",B.LD,"Shift",B.MT],A.ap("d7<y,S<m?>>"))
+B.LW=s([B.qU,null,null,B.wA],t.L)
 B.Nm=s([B.wm,null,null,B.wB],t.L)
 B.Ms=s([B.wn,null,null,B.wC],t.L)
-B.MT=s([B.wo,null,null,B.dQ],t.L)
+B.MV=s([B.wo,null,null,B.dQ],t.L)
 B.Ll=s([B.wp,null,null,B.wD],t.L)
 B.NA=s([B.wq,null,null,B.mD],t.L)
-B.Nx=s([B.wr,null,null,B.fU],t.L)
-B.M4=s([B.ws,null,null,B.dR],t.L)
+B.Ny=s([B.wr,null,null,B.fU],t.L)
+B.M2=s([B.ws,null,null,B.dR],t.L)
 B.NI=s([B.wt,null,null,B.fV],t.L)
-B.Nw=s([B.wu,null,null,B.dS],t.L)
-B.M3=s([B.wv,null,null,B.mE],t.L)
-B.Lr=s([B.ww,null,null,B.dT],t.L)
-B.Md=s([B.wx,null,null,B.fW],t.L)
+B.Nx=s([B.wu,null,null,B.dS],t.L)
+B.M1=s([B.wv,null,null,B.mE],t.L)
+B.Lq=s([B.ww,null,null,B.dT],t.L)
+B.Mb=s([B.wx,null,null,B.fW],t.L)
 B.Nn=s([B.wy,null,null,B.dU],t.L)
 B.Np=s([B.wz,null,null,B.fX],t.L)
-B.M6=s([B.fS,B.fS,B.iY,null],t.L)
+B.M4=s([B.fS,B.fS,B.iY,null],t.L)
 B.NB=s([B.iU,null,B.iU,null],t.L)
-B.Mx=s([B.cm,null,null,B.dR],t.L)
-B.My=s([B.c5,null,null,B.dS],t.L)
-B.Mz=s([B.c6,null,null,B.dT],t.L)
+B.My=s([B.cm,null,null,B.dR],t.L)
+B.Mz=s([B.c5,null,null,B.dS],t.L)
+B.MA=s([B.c6,null,null,B.dT],t.L)
 B.NG=s([B.cn,null,null,B.dU],t.L)
-B.Nu=s([B.mx,null,null,B.mE],t.L)
-B.M7=s([B.fR,B.fR,B.iX,null],t.L)
+B.Nv=s([B.mx,null,null,B.mE],t.L)
+B.M5=s([B.fR,B.fR,B.iX,null],t.L)
 B.N1=s([B.bh,null,null,B.dQ],t.L)
-B.MA=s([B.dN,null,null,B.fU],t.L)
-B.M2=s([B.iT,null,null,B.mC],t.L)
-B.MB=s([B.dO,null,null,B.fW],t.L)
-B.Nv=s([B.fQ,null,null,B.mD],t.L)
-B.M8=s([B.fT,B.fT,B.iZ,null],t.L)
-B.MC=s([B.fO,null,null,B.fV],t.L)
+B.MB=s([B.dN,null,null,B.fU],t.L)
+B.M0=s([B.iT,null,null,B.mC],t.L)
+B.MC=s([B.dO,null,null,B.fW],t.L)
+B.Nw=s([B.fQ,null,null,B.mD],t.L)
+B.M6=s([B.fT,B.fT,B.iZ,null],t.L)
+B.MD=s([B.fO,null,null,B.fV],t.L)
 B.N7=s([B.fP,null,null,B.fX],t.L)
-B.M9=s([B.db,B.db,B.dP,null],t.L)
-B.Pv=new A.d7(["*",B.LY,"+",B.Nm,"-",B.Ms,".",B.MT,"/",B.Ll,"0",B.NA,"1",B.Nx,"2",B.M4,"3",B.NI,"4",B.Nw,"5",B.M3,"6",B.Lr,"7",B.Md,"8",B.Nn,"9",B.Np,"Alt",B.M6,"AltGraph",B.NB,"ArrowDown",B.Mx,"ArrowLeft",B.My,"ArrowRight",B.Mz,"ArrowUp",B.NG,"Clear",B.Nu,"Control",B.M7,"Delete",B.N1,"End",B.MA,"Enter",B.M2,"Home",B.MB,"Insert",B.Nv,"Meta",B.M8,"PageDown",B.MC,"PageUp",B.N7,"Shift",B.M9],A.ap("d7<y,S<f?>>"))
+B.M7=s([B.db,B.db,B.dP,null],t.L)
+B.Pv=new A.d7(["*",B.LW,"+",B.Nm,"-",B.Ms,".",B.MV,"/",B.Ll,"0",B.NA,"1",B.Ny,"2",B.M2,"3",B.NI,"4",B.Nx,"5",B.M1,"6",B.Lq,"7",B.Mb,"8",B.Nn,"9",B.Np,"Alt",B.M4,"AltGraph",B.NB,"ArrowDown",B.My,"ArrowLeft",B.Mz,"ArrowRight",B.MA,"ArrowUp",B.NG,"Clear",B.Nv,"Control",B.M5,"Delete",B.N1,"End",B.MB,"Enter",B.M0,"Home",B.MC,"Insert",B.Nw,"Meta",B.M6,"PageDown",B.MD,"PageUp",B.N7,"Shift",B.M7],A.ap("d7<y,S<f?>>"))
 B.Qf={KeyA:0,KeyB:1,KeyC:2,KeyD:3,KeyE:4,KeyF:5,KeyG:6,KeyH:7,KeyI:8,KeyJ:9,KeyK:10,KeyL:11,KeyM:12,KeyN:13,KeyO:14,KeyP:15,KeyQ:16,KeyR:17,KeyS:18,KeyT:19,KeyU:20,KeyV:21,KeyW:22,KeyX:23,KeyY:24,KeyZ:25,Digit1:26,Digit2:27,Digit3:28,Digit4:29,Digit5:30,Digit6:31,Digit7:32,Digit8:33,Digit9:34,Digit0:35,Minus:36,Equal:37,BracketLeft:38,BracketRight:39,Backslash:40,Semicolon:41,Quote:42,Backquote:43,Comma:44,Period:45,Slash:46}
 B.wP=new A.bQ(B.Qf,["a","b","c","d","e","f","g","h","i","j","k","l","m","n","o","p","q","r","s","t","u","v","w","x","y","z","1","2","3","4","5","6","7","8","9","0","-","=","[","]","\\",";","'","`",",",".","/"],t.li)
 B.Qd={"zh-Hant":0,"zh-TW":1,"zh-MO":2,"zh-HK":3,ja:4,ko:5,zh:6,"zh-Hans":7,"zh-CN":8}
 B.mq=s(["Noto Sans TC"],t.s)
-B.MW=s(["Noto Sans HK","Noto Sans TC"],t.s)
-B.M0=s(["Noto Sans JP"],t.s)
-B.Lt=s(["Noto Sans KR"],t.s)
-B.qH=s(["Noto Sans SC"],t.s)
+B.MX=s(["Noto Sans HK","Noto Sans TC"],t.s)
+B.LZ=s(["Noto Sans JP"],t.s)
+B.Lr=s(["Noto Sans KR"],t.s)
+B.qF=s(["Noto Sans SC"],t.s)
 B.NM=s(["Noto Sans SC","Noto Sans TC"],t.s)
-B.j1=new A.bQ(B.Qd,[B.mq,B.mq,B.mq,B.MW,B.M0,B.Lt,B.qH,B.qH,B.NM],t.VJ)
+B.j1=new A.bQ(B.Qd,[B.mq,B.mq,B.mq,B.MX,B.LZ,B.Lr,B.qF,B.qF,B.NM],t.VJ)
 B.Q9={Abort:0,Again:1,AltLeft:2,AltRight:3,ArrowDown:4,ArrowLeft:5,ArrowRight:6,ArrowUp:7,AudioVolumeDown:8,AudioVolumeMute:9,AudioVolumeUp:10,Backquote:11,Backslash:12,Backspace:13,BracketLeft:14,BracketRight:15,BrightnessDown:16,BrightnessUp:17,BrowserBack:18,BrowserFavorites:19,BrowserForward:20,BrowserHome:21,BrowserRefresh:22,BrowserSearch:23,BrowserStop:24,CapsLock:25,Comma:26,ContextMenu:27,ControlLeft:28,ControlRight:29,Convert:30,Copy:31,Cut:32,Delete:33,Digit0:34,Digit1:35,Digit2:36,Digit3:37,Digit4:38,Digit5:39,Digit6:40,Digit7:41,Digit8:42,Digit9:43,DisplayToggleIntExt:44,Eject:45,End:46,Enter:47,Equal:48,Escape:49,Esc:50,F1:51,F10:52,F11:53,F12:54,F13:55,F14:56,F15:57,F16:58,F17:59,F18:60,F19:61,F2:62,F20:63,F21:64,F22:65,F23:66,F24:67,F3:68,F4:69,F5:70,F6:71,F7:72,F8:73,F9:74,Find:75,Fn:76,FnLock:77,GameButton1:78,GameButton10:79,GameButton11:80,GameButton12:81,GameButton13:82,GameButton14:83,GameButton15:84,GameButton16:85,GameButton2:86,GameButton3:87,GameButton4:88,GameButton5:89,GameButton6:90,GameButton7:91,GameButton8:92,GameButton9:93,GameButtonA:94,GameButtonB:95,GameButtonC:96,GameButtonLeft1:97,GameButtonLeft2:98,GameButtonMode:99,GameButtonRight1:100,GameButtonRight2:101,GameButtonSelect:102,GameButtonStart:103,GameButtonThumbLeft:104,GameButtonThumbRight:105,GameButtonX:106,GameButtonY:107,GameButtonZ:108,Help:109,Home:110,Hyper:111,Insert:112,IntlBackslash:113,IntlRo:114,IntlYen:115,KanaMode:116,KeyA:117,KeyB:118,KeyC:119,KeyD:120,KeyE:121,KeyF:122,KeyG:123,KeyH:124,KeyI:125,KeyJ:126,KeyK:127,KeyL:128,KeyM:129,KeyN:130,KeyO:131,KeyP:132,KeyQ:133,KeyR:134,KeyS:135,KeyT:136,KeyU:137,KeyV:138,KeyW:139,KeyX:140,KeyY:141,KeyZ:142,KeyboardLayoutSelect:143,Lang1:144,Lang2:145,Lang3:146,Lang4:147,Lang5:148,LaunchApp1:149,LaunchApp2:150,LaunchAssistant:151,LaunchControlPanel:152,LaunchMail:153,LaunchScreenSaver:154,MailForward:155,MailReply:156,MailSend:157,MediaFastForward:158,MediaPause:159,MediaPlay:160,MediaPlayPause:161,MediaRecord:162,MediaRewind:163,MediaSelect:164,MediaStop:165,MediaTrackNext:166,MediaTrackPrevious:167,MetaLeft:168,MetaRight:169,MicrophoneMuteToggle:170,Minus:171,NonConvert:172,NumLock:173,Numpad0:174,Numpad1:175,Numpad2:176,Numpad3:177,Numpad4:178,Numpad5:179,Numpad6:180,Numpad7:181,Numpad8:182,Numpad9:183,NumpadAdd:184,NumpadBackspace:185,NumpadClear:186,NumpadClearEntry:187,NumpadComma:188,NumpadDecimal:189,NumpadDivide:190,NumpadEnter:191,NumpadEqual:192,NumpadMemoryAdd:193,NumpadMemoryClear:194,NumpadMemoryRecall:195,NumpadMemoryStore:196,NumpadMemorySubtract:197,NumpadMultiply:198,NumpadParenLeft:199,NumpadParenRight:200,NumpadSubtract:201,Open:202,PageDown:203,PageUp:204,Paste:205,Pause:206,Period:207,Power:208,PrintScreen:209,PrivacyScreenToggle:210,Props:211,Quote:212,Resume:213,ScrollLock:214,Select:215,SelectTask:216,Semicolon:217,ShiftLeft:218,ShiftRight:219,ShowAllWindows:220,Slash:221,Sleep:222,Space:223,Super:224,Suspend:225,Tab:226,Turbo:227,Undo:228,WakeUp:229,ZoomToggle:230}
 B.zN=new A.n(458907)
 B.zt=new A.n(458873)
@@ -100424,8 +100424,8 @@ B.Sh=new A.a3(B.Gl,B.Ge)
 B.FT=new A.t(1,0.9725490196078431,0.8823529411764706,0.6509803921568628,B.f)
 B.FF=new A.t(1,0.47843137254901963,0.35294117647058826,0.07058823529411765,B.f)
 B.Sm=new A.a3(B.FT,B.FF)
-B.MK=s([B.SK,B.SD,B.SH,B.Sh,B.Sm],t.iT)
-B.Q3=new A.ld(B.FK,B.pq,B.FP,B.Fx,B.p2,B.MK)
+B.MM=s([B.SK,B.SD,B.SH,B.Sh,B.Sm],t.iT)
+B.Q3=new A.ld(B.FK,B.pq,B.FP,B.Fx,B.p2,B.MM)
 B.Gn=new A.t(1,0.34901960784313724,0.2627450980392157,0.2196078431372549,B.f)
 B.FR=new A.t(1,0.14901960784313725,0.22745098039215686,0.17647058823529413,B.f)
 B.FD=new A.t(1,0.24705882352941178,0.35294117647058826,0.27058823529411763,B.f)
@@ -100444,8 +100444,8 @@ B.SN=new A.a3(B.Ft,B.FS)
 B.FW=new A.t(1,0.30196078431372547,0.25098039215686274,0.13333333333333333,B.f)
 B.G6=new A.t(1,0.9490196078431372,0.8431372549019608,0.5490196078431373,B.f)
 B.SG=new A.a3(B.FW,B.G6)
-B.MD=s([B.Sn,B.Su,B.SB,B.SN,B.SG],t.iT)
-B.Q4=new A.ld(B.Gn,B.l8,B.l8,B.FR,B.FD,B.MD)
+B.ME=s([B.Sn,B.Su,B.SB,B.SN,B.SG],t.iT)
+B.Q4=new A.ld(B.Gn,B.l8,B.l8,B.FR,B.FD,B.ME)
 B.wX=new A.es(B.i,B.i)
 B.fZ=new A.h(0,1)
 B.Qn=new A.h(0,20)
@@ -100591,8 +100591,8 @@ B.AK=new A.qx(1,"transientCallbacks")
 B.AL=new A.qx(2,"midFrameMicrotasks")
 B.e_=new A.qx(3,"persistentCallbacks")
 B.mZ=new A.qx(4,"postFrameCallbacks")
-B.SX=new A.nm("K\xfc\xe7\xfck bir mola","\u0130htiyac\u0131na g\xf6re bir pratik se\xe7.",null)
-B.SY=new A.nm("Ne hissettin?","Bir an dur ve \u015fu anki h\xe2lini fark et.",null)
+B.SX=new A.nm("K\xfc\xe7\xfck bir mola","\u0130htiyac\u0131na g\xf6re bir pratik se\xe7ebilirsin.",null)
+B.SY=new A.nm("Ne hissettin?","Bir an durup \u015fu anki h\xe2lini fark etmeye ne dersin?",null)
 B.SZ=new A.nm("Duygu g\xfcnl\xfc\u011f\xfc","Her duyguya burada yer var.",null)
 B.AM=new A.aeP(0,"englishLike")
 B.jl=new A.C4(0,"idle")
@@ -101234,9 +101234,9 @@ B.Zs=new A.l(!0,B.a2,null,".AppleSystemUIFont",null,null,null,null,null,null,nul
 B.ZN=new A.l(!0,B.l,null,".AppleSystemUIFont",null,null,null,null,null,null,null,null,null,null,null,null,null,B.j,null,null,null,"blackRedwoodCity labelMedium",null,null,null,null)
 B.WY=new A.l(!0,B.l,null,".AppleSystemUIFont",null,null,null,null,null,null,null,null,null,null,null,null,null,B.j,null,null,null,"blackRedwoodCity labelSmall",null,null,null,null)
 B.a_S=new A.dX(B.YI,B.XF,B.YJ,B.Z9,B.Xm,B.Xu,B.XY,B.Z4,B.Y9,B.Zv,B.WR,B.X8,B.Zs,B.ZN,B.WY)
-B.a_T=new A.h6("Ayarlar",null,null,null,null,null,null,null,null,null)
-B.a_U=new A.h6("\u0130ki haftal\u0131k \xf6zetler",null,null,null,null,null,null,null,null,null)
-B.a_V=new A.h6("\xc7apana d\xf6n",null,null,null,null,null,null,null,null,null)
+B.a_T=new A.h6("\xc7apana d\xf6n\xfc\u015f",null,null,null,null,null,null,null,null,null)
+B.a_U=new A.h6("Ayarlar",null,null,null,null,null,null,null,null,null)
+B.a_V=new A.h6("\u0130ki haftal\u0131k \xf6zetler",null,null,null,null,null,null,null,null,null)
 B.a_W=new A.h6("Saat ekle",null,null,null,null,null,null,null,null,null)
 B.a_Z=new A.h6("Bug\xfcn\xfc yaz",null,null,null,null,null,null,null,null,null)
 B.Cd=new A.Qb(0,"system")
@@ -101435,8 +101435,8 @@ B.a25=new A.Ea(B.oP)
 B.a26=new A.Ea(B.oQ)
 B.a3M=new A.am7(0,"plain")
 B.GA=new A.t(0.01568627450980392,0,0,0,B.f)
-B.Lo=s([B.GA,B.A],t.t_)
-B.a27=new A.jl(B.Lo)
+B.Ln=s([B.GA,B.A],t.t_)
+B.a27=new A.jl(B.Ln)
 B.a28=new A.jl(null)
 B.nR=new A.rc(0,"backButton")
 B.nS=new A.rc(1,"nextButton")
