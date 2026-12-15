@@ -9,7 +9,7 @@ Bu uygulama profesyonel psikolojik destek yerine geçmez; kendini iyi hissetmiyo
 ## Dene
 
 - **Web:** https://yusssufffi.github.io/nefes-app/
-- **Android:** [Releases](https://github.com/yusssufffi/nefes-app/releases/latest) sayfasından `Nefes-0.5.0.apk` dosyasını indir.
+- **Android:** [Releases](https://github.com/yusssufffi/nefes-app/releases/latest) sayfasından `Nefes-0.5.1.apk` dosyasını indir.
   1. APK'yı telefonda aç.
   2. İstenirse "bilinmeyen uygulamaları yükleme" iznini ver.
   3. Kur.
