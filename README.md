@@ -1,11 +1,15 @@
 # Nefes
 
-Günlük mindfulness pratiği için sade bir uygulama: nefes egzersizleri, rehberli beden taraması ve oturma meditasyonları, "Anda mısın?" hatırlatmaları, duygu günlüğü ve iki haftalık özet. Hesap gerekmez; tüm veriler cihazda kalır.
+Günlük mindfulness pratiği için sade bir uygulama: nefes egzersizleri, rehberli beden taraması ve oturma meditasyonları, "Anda mısın?" hatırlatmaları, duygu günlüğü ve iki haftalık özet.
+
+Workshop grubuyla pilot olarak kullanılıyor. E-posta ile hesap açılır; kayıtlar Avrupa Birliği'ndeki (Frankfurt) sunucularda saklanır. Notlar varsayılan olarak yalnızca kişiye görünür; istenirse tek tek mentörle paylaşılır ve paylaşım istendiği an geri alınır.
+
+Bu uygulama profesyonel psikolojik destek yerine geçmez; kendini iyi hissetmiyorsan bir uzmana başvur.
 
 ## Dene
 
 - **Web:** https://yusssufffi.github.io/nefes-app/
-- **Android:** [Releases](https://github.com/yusssufffi/nefes-app/releases/latest) sayfasından `Nefes-0.4.0.apk` dosyasını indir.
+- **Android:** [Releases](https://github.com/yusssufffi/nefes-app/releases/latest) sayfasından `Nefes-0.5.0.apk` dosyasını indir.
   1. APK'yı telefonda aç.
   2. İstenirse "bilinmeyen uygulamaları yükleme" iznini ver.
   3. Kur.
